@@ -8,13 +8,6 @@ export default function Services() {
         <div className="mx-auto max-w-screen-xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8 lg:py-16">
           <div className="mx-auto max-w-lg text-center md:w-8/12">
             <h2 className="text-3xl font-bold sm:text-4xl ">Our Services</h2>
-
-            {/* <p className="mt-4">
-              Waste Wise Web provides a holistic solution to waste management
-              challenges, promoting informed action. With accessible features
-              and community engagement tools, it reshapes attitudes towards
-              waste for a sustainable future.
-            </p> */}
           </div>
 
           <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">

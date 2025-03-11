@@ -19,7 +19,7 @@ import Legend from "./Legend";
 import Footer from "./Footer";
 
 export default function Maps() {
-  const locationIQApiKey = "ADD YOUR API KEY HERE";
+  const locationIQApiKey = "AlzaSyLZVs7QTDMr9fMphdorgJs1KhYrqiN_ONJ";
 
   const [forestLocations, setForestLocations] = useState([]);
   const [userLocation, setUserLocation] = useState(null);
@@ -210,7 +210,7 @@ export default function Maps() {
                 >
                   <TileLayer
                     attribution="Google Maps"
-                    url="https://www.google.cn/maps/vt?lyrs=m@189&gl=cn&x={x}&y={y}&z={z}"
+                    url="https://www.gomaps.pro/maps/vt?lyrs=m@189&gl=cn&x={x}&y={y}&z={z}"
                   />
                   <Marker
                     position={[userLocation.lat, userLocation.lon]}
@@ -236,7 +236,7 @@ export default function Maps() {
                         {location.name}
                         <div>
                           <a
-                            href={`https://www.google.com/maps/search/?api=1&query=${location.lat},${location.lon}`}
+                            href={`https://www.gomaps.pro/maps/search/?api=1&query=${location.lat},${location.lon}`}
                             target="_blank"
                             rel="noopener noreferrer"
                           >
