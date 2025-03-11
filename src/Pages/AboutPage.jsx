@@ -3,7 +3,9 @@ import Header from "../Components/Navbar";
 import Footer from "../Components/Footer";
 import AboutIntro from "../Components/About-Us/AboutIntro";
 import Services from "../Components/About-Us/Services";
-import darshan from "../assets/darshan.png";
+import varsha from "../assets/varshaprofile.jpg";
+import sachi from "../assets/sachiprofile.jpeg";
+import divya from "../assets/divyaprofile.jpeg";
 
 function AboutPage() {
   return (
@@ -14,7 +16,7 @@ function AboutPage() {
         <Services />
         <div
           className="py-6 sm:py-8 lg:py-12  md:px-28"
-          style={{ background: "#E2F5D2" }}
+          style={{ background: "#F0FFF0" }}
         >
           <div className="flex flex-col text-center w-full mb-20">
             <h1
@@ -33,35 +35,7 @@ function AboutPage() {
             <div className="space-y-4">
               <div href="#" target="_blank" className="space-y-4">
                 <img
-                  src={darshan}
-                  className="mx-auto h-40 w-40 rounded-full xl:w-56 xl:h-56"
-                />
-
-                <h3 className="font-medium text-black text-2xl text-center">
-                  Divya Chaudhari
-                </h3>
-              </div>
-            </div>
-
-            <div className="space-y-4">
-              <div href="#" target="_blank" className="space-y-4">
-                <img
-                  src={darshan}
-                  alt="Your Alt Text"
-                  className="mx-auto h-40 w-40 rounded-full xl:w-56 xl:h-56"
-                />
-
-                <h3 className="font-medium text-black text-2xl text-center">
-                  Sachi Mali
-                </h3>
-              </div>
-
-            </div>
-            <div className="space-y-4">
-              <div href="#" target="_blank" className="space-y-4">
-                <img
-                  src={darshan}
-                  alt="Your Alt Text"
+                  src={sachi}
                   className="mx-auto h-40 w-40 rounded-full xl:w-56 xl:h-56"
                 />
 
@@ -70,16 +44,44 @@ function AboutPage() {
                 </h3>
               </div>
             </div>
+
             <div className="space-y-4">
               <div href="#" target="_blank" className="space-y-4">
                 <img
-                  src={darshan}
+                  src={sachi}
                   alt="Your Alt Text"
                   className="mx-auto h-40 w-40 rounded-full xl:w-56 xl:h-56"
                 />
 
                 <h3 className="font-medium text-black text-2xl text-center">
-                  Aditya Kargutkar
+                    Sachi Mali
+                </h3>
+              </div>
+
+            </div>
+            <div className="space-y-4">
+              <div href="#" target="_blank" className="space-y-4">
+                <img
+                  src={sachi}
+                  alt="Your Alt Text"
+                  className="mx-auto h-40 w-40 rounded-full xl:w-56 xl:h-56"
+                />
+
+                <h3 className="font-medium text-black text-2xl text-center">
+                     Divya Chaudhari
+                </h3>
+              </div>
+            </div>
+            <div className="space-y-4">
+              <div href="#" target="_blank" className="space-y-4">
+                <img
+                  src={sachi}
+                  alt="Your Alt Text"
+                  className="mx-auto h-40 w-40 rounded-full xl:w-56 xl:h-56"
+                />
+
+                <h3 className="font-medium text-black text-2xl text-center">
+                    Aditya Kargutkar
                 </h3>
               </div>
             </div>
@@ -88,7 +90,7 @@ function AboutPage() {
       </div>
 
       <div>
-        {/* <Footer /> */}
+        { <Footer /> }
       </div>
     </>
   );

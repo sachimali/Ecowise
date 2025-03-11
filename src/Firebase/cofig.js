@@ -7,13 +7,13 @@ import { getStorage } from "firebase/storage";
 
 const firebaseConfig = {
   //Firebase Credentials
-  apiKey: "AIzaSyC9Oh1_OfER7haN-Zi3UetPwN-PM-_qBr4",
-  authDomain: "healify-b26e2.firebaseapp.com",
-  projectId: "healify-b26e2",
-  storageBucket: "healify-b26e2.firebasestorage.app",
-  messagingSenderId: "318460342469",
-  appId: "1:318460342469:web:7130f35c22ffd09b1200ac",
-  measurementId: "G-ZGQ2BL18WW"
+  apiKey: "AIzaSyDwfg3giN0dzP0KQMBNqa_WMikGTZKYwCo",
+  authDomain: "ecowise-1e516.firebaseapp.com",
+  projectId: "ecowise-1e516",
+  storageBucket: "ecowise-1e516.firebasestorage.app",
+  messagingSenderId: "85722876294",
+  appId: "1:85722876294:web:3d867ce2b2399f84c28407",
+  measurementId: "G-YBJQRMTJEE"
 };
 
 const app = initializeApp(firebaseConfig);

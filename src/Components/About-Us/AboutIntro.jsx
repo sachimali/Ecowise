@@ -1,7 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-// import Logo from '../../assets/logo.jpg'
-import Logo from "../../assets/Ecodarkgreen.png";
+import Logo from '../../assets/logo.jpg'
 
 export default function AboutIntro() {
   return (
@@ -17,9 +16,9 @@ export default function AboutIntro() {
               <h2 className="text-3xl font-bold sm:text-4xl text-gray-300 ">Who are we?</h2>
 
               <p className="mt-4 text-gray-200 md:text-justify">
-                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Laudantium suscipit distinctio laborum fugit? Tempore illo facere minima magnam blanditiis, vitae asperiores.
-                <br /> Vero eius repellendus minima soluta earum quisquam voluptatem quas eum! Unde inventore, commodi cum nobis reiciendis, explicabo maiores sit vitae voluptatum fuga ex nemo! Lorem, ipsum dolor sit amet consectetur adipisicing elit.
-                <br /> Corrupti dolore aspernatur quos facere laborum perferendis accusamus aperiam aliquam repellendus obcaecati. Ratione, repellendus consequuntur. 
+              At EcoWise, we believe in empowering individuals to take meaningful action for the environment. Our platform connects people with eco-friendly initiatives, helping them report waste dumps, track their carbon footprint, and find recycling & disposal facilities with ease.
+                <br /> EcoWise is built for the community, by the community—because every small action counts.
+                <br /> We're more than just an app—we're a community of changemakers, working together for a cleaner, greener future. Join us in making sustainability effortless and rewarding!  
               </p>
 
               <Link

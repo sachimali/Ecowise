@@ -1,8 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import Campaign from "./../Pages/Campaign";
-import Logo from "./../assets/Ecodarkgreen.png";
-import LogoL from "./../assets/Ecolightgreen.png";
+import Logo from "./../assets/logo.jpg";
 
 function Navbar() {
   const [hasEmail, sethasEmail] = useState(false);
@@ -41,37 +40,27 @@ function Navbar() {
       // style={{ background: "#C5EBA8" }}
     >
       <div className="mx-auto max-w-screen-xl px-4 sm:px-6 lg:px-8 ">
-      <div className="flex h-16 items-center justify-between md:border-b-2 md:border-gray-200">
-        <div className="flex-1 md:flex md:items-center md:gap-12 flex item-center">
-        <Link
-          to="/"
-          className="ml-3 text-xl  hover:text-green-500"
-          style={{ textDecoration: "none" }}
-        >
-          <a
-          className="flex font-medium items-center justify-center hover:text-green-500 text-gray-900  md:mb-0"
-          style={{ textDecoration: "none" }}
-          >              
-          <img 
-            className="w-11 h-11 text-white mix-blend-darken" 
-            id="logo"
-            src={Logo} 
-            alt="" 
-            srcSet="" 
-            // onMouseOver={e => e.currentTarget.src = LogoL} 
-            // onMouseOut={e => e.currentTarget.src = Logo}
-          />
-          <span
-            className="text-3xl text-[#02391e]  hover:text-[#99e631] italic font-bold"
-            style={{ textDecoration: "none" }}
-            onMouseOver={() => document.getElementById('logo').src = LogoL}
-            onMouseOut={() => document.getElementById('logo').src = Logo}
-          >
-            EcoWise
-          </span>
-          </a>
-        </Link>
-        </div>
+        <div className="flex h-16 items-center justify-between md:border-b-2 md:border-gray-200">
+          <div className="flex-1 md:flex md:items-center md:gap-12 flex item-center">
+            <Link
+              to="/"
+              className="ml-3 text-xl  hover:text-green-500"
+              style={{ textDecoration: "none" }}
+            >
+              <a
+                className="flex font-medium items-center justify-center hover:text-green-500 text-gray-900  md:mb-0"
+                style={{ textDecoration: "none" }}
+              >              
+                <img className="w-12 h-12 text-white mix-blend-darken" src={Logo} alt="" srcset="" />
+                <span
+                  className="text-xl text-green-900  hover:text-green-500 italic font-bold"
+                  style={{ textDecoration: "none" }}
+                >
+                  EcoWise
+                </span>
+              </a>
+            </Link>
+          </div>
 
         <div className="md:flex md:items-center md:gap-12">
         <nav aria-label="Global" className="hidden md:block">
@@ -221,12 +210,12 @@ function Navbar() {
                 isAdmin ? (
                   <div className="sm:flex sm:gap-4 ">
                     <Link to="/admin" className="flex items-center">
-                      <a className="rounded-md bg-teal-600 lg:px-5 py-2.5 text-sm font-medium text-white shadow hidden md:block">
+                      <a className="rounded-md bg-[#02391e] lg:px-5 py-2.5 text-sm font-medium text-white shadow hidden md:block">
                         Dashboard
                       </a>
                     </Link>
                     <Link to="/profile" className="flex items-center">
-                      <a className="rounded-md bg-teal-600 lg:px-5 px-3 py-2.5 text-sm font-medium text-white shadow">
+                      <a className="rounded-md bg-[#02391e] lg:px-5 px-3 py-2.5 text-sm font-medium text-white shadow">
                         Profile
                       </a>
                     </Link>
@@ -234,7 +223,7 @@ function Navbar() {
                 ) : (
                   <div className="sm:flex sm:gap-4">
                     <Link to="/profile" className="flex items-center">
-                      <a className="rounded-md bg-teal-600 lg:px-5 px-3 py-2.5 text-sm font-medium text-white shadow">
+                      <a className="rounded-md bg-[#02391e] lg:px-5 px-3 py-2.5 text-sm font-medium text-white shadow">
                         Profile
                       </a>
                     </Link>
@@ -243,7 +232,7 @@ function Navbar() {
               ) : (
                 <div className="sm:flex sm:gap-4">
                   <Link to="/login" className="flex items-center">
-                    <a className="rounded-md bg-teal-600 lg:px-5 px-3 py-2.5 text-sm font-medium text-white shadow">
+                    <a className="rounded-md bg-[#02391e] lg:px-5 px-3 py-2.5 text-sm font-medium text-white shadow">
                       Login
                     </a>
                   </Link>

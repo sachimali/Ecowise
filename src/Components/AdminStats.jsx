@@ -31,7 +31,7 @@ function AdminStats(props) {
               Overview
             </h1>
             <p className="lg:w-2/3 mx-auto leading-relaxed text-base mt-4">
-              Welcome to the Waste Wise Web Admin Dashboard. This is your
+              Welcome to the EcoWise Admin Dashboard. This is your
               central hub for managing and promoting environmental awareness.
               Explore the latest initiatives, track progress, and engage with
               the community to make a positive impact on our environment. Let's
