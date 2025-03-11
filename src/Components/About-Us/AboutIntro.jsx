@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import Logo from '../../assets/Ecoleaf.png'
+import Logo from '../../assets/logo.jpg'
 
 export default function AboutIntro() {
   return (
@@ -9,7 +9,7 @@ export default function AboutIntro() {
         <div className="mx-auto max-w-screen-xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8 lg:py-1 h-3/6">
           <div className="grid grid-cols-1 lg:grid-cols-2 lg:gap-16 mx-auto py-">
             <div className="relative h-64 overflow-hidden rounded-lg sm:h-80 lg:order-last lg:h-full ">
-              <img className="rounded-full w-full h-full mix-blend-darken " src={Logo} alt="" srcset="" />
+              <img className="rounded-full w-[90%] h-[90%] mix-blend-darken " src="" alt="" srcset="" />
             </div>
 
             <div className="lg:py-24">

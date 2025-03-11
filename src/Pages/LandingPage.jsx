@@ -23,7 +23,7 @@ function LandingPage() {
           <StatsView />
           <Products />
           <Blogs />
-          {/* <Testimonial/> */}
+          <Testimonial/>
           {/* <FAQ /> */}
           <Footer />
         </>

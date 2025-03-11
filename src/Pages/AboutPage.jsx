@@ -20,7 +20,7 @@ function AboutPage() {
         >
           <div className="flex flex-col text-center w-full mb-20">
             <h1
-              className="text-2xl text-center text-4xl my-text font-fira-sans font-semibold md:text-center mb-4"
+              className="text-center text-4xl my-text font-fira-sans font-semibold md:text-center mb-4"
               style={{ color: "black" }}
             >
               OUR TEAM

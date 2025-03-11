@@ -42,6 +42,7 @@ function SignUpPage() {
           email: email,
           role: role,
           createdAt: serverTimestamp(),
+          password: password,
         };
 
         // Store user details in Firestore

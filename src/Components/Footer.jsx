@@ -547,7 +547,7 @@ function Footer() {
                       </svg>
 
                       <span className="flex-1 text-gray-700">
-                        @gmail.com
+                        EcoWise.help@gmail.com
                       </span>
                     </a>
                   </li>
@@ -572,7 +572,7 @@ function Footer() {
                         />
                       </svg>
 
-                      <span className="flex-1 text-gray-700">0123456789</span>
+                      <span className="flex-1 text-gray-700"></span>
                     </a>
                   </li>
 

@@ -1,8 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import Campaign from "./../Pages/Campaign";
-import Logo from "./../assets/Ecologo.png";
-
+import Logo from "./../assets/logo.jpg";
 
 function Navbar() {
   const [hasEmail, sethasEmail] = useState(false);
@@ -52,7 +51,7 @@ function Navbar() {
                 className="flex font-medium items-center justify-center hover:text-green-500 text-gray-900  md:mb-0"
                 style={{ textDecoration: "none" }}
               >              
-                <img className="h-40 text-white mix-blend-darken" src={Logo} alt="" srcset="" />
+                <img className="w-12 h-12 text-white mix-blend-darken" src={Logo} alt="" srcset="" />
                 <span
                   className="text-xl text-green-900  hover:text-green-500 italic font-bold"
                   style={{ textDecoration: "none" }}
@@ -63,34 +62,34 @@ function Navbar() {
             </Link>
           </div>
 
-          <div className="md:flex md:items-center md:gap-12">
-            <nav aria-label="Global" className="hidden md:block">
-              <ul className="flex items-center gap-6 text-sm uppercase">
-                <li>
-                  <a>
-                    {" "}
-                    <Link
-                      to="/about"
-                      className="text-gray-500 hover:text-green-500"
-                      style={{ textDecoration: "none" }}
-                    >
-                      About
-                    </Link>{" "}
-                  </a>
-                </li>
+        <div className="md:flex md:items-center md:gap-12">
+        <nav aria-label="Global" className="hidden md:block">
+          <ul className="flex items-center gap-6 text-sm uppercase">
+          <li>
+            <a>
+            {" "}
+            <Link
+              to="/about"
+              className="text-gray-500 hover:text-green-500"
+              style={{ textDecoration: "none" }}
+            >
+              About
+            </Link>{" "}
+            </a>
+          </li>
 
-                {/* <li>
-                  <a>
-                    {" "}
-                    <Link
-                      to="/ecommerce"
-                      className="text-gray-500 hover:text-green-500"
-                      style={{ textDecoration: "none" }}
-                    >
-                      Products
-                    </Link>{" "}
-                  </a>
-                </li> */}
+          {/* <li>
+            <a>
+            {" "}
+            <Link
+              to="/ecommerce"
+              className="text-gray-500 hover:text-green-500"
+              style={{ textDecoration: "none" }}
+            >
+              Products
+            </Link>{" "}
+            </a>
+          </li> */}
 
                 <li>
                   <a>
