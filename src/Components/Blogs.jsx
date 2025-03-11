@@ -39,7 +39,7 @@ function Blogs() {
   }, []);
   return (
     <section className="text-gray-600 body-font md:px-32"
-    style={{ background: "#E2F5D2" }}>
+    style={{ background: "#F0FFF0" }}>
     
       <div className="h-1 bg-gray-200 rounded overflow-hidden">
         <div className="w-ful h-full bg-green-500"></div>
