@@ -89,7 +89,7 @@ function Receipt() {
               />
             </g>
           </svg>
-          <p>Waste Wise Web</p>
+          <p>EcoWise</p>
         </div>
       </section>
     </div>

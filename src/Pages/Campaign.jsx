@@ -60,7 +60,7 @@ function Campaign() {
         const todayDateString = today.toISOString().split("T")[0];
         const campaignQuery = query(
           collection(getFirestore(), "requests"),
-          // where("date", ">", todayDateString),
+          where("date", ">", todayDateString),
           where("approval", "==", "true")
         );
 
