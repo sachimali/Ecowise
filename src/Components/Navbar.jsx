@@ -62,7 +62,7 @@ function Navbar() {
              // onMouseOut={e => e.currentTarget.src = Logo}
            />
            <span
-             className="text-3xl text-[#02391e]  hover:text-[#99e631] italic font-bold"
+             className="text-3xl text-green-500  hover:text-green-700 italic font-bold"
              style={{ textDecoration: "none" }}
              onMouseOver={() => document.getElementById('logo').src = LogoL}
              onMouseOut={() => document.getElementById('logo').src = Logo}
@@ -89,7 +89,7 @@ function Navbar() {
             </a>
           </li>
 
-          {/* <li>
+          <li>
             <a>
             {" "}
             <Link
@@ -100,7 +100,7 @@ function Navbar() {
               Products
             </Link>{" "}
             </a>
-          </li> */}
+          </li>
 
                 <li>
                   <a>
@@ -191,7 +191,7 @@ function Navbar() {
                             Carbon Footprint
                           </Link>
                         </li>
-                        {/* <li>
+                        <li>
                           <Link
                             to="/requestcampaign"
                             className="block py-2 px-4 text-gray-700 hover:text-green-500"
@@ -199,8 +199,8 @@ function Navbar() {
                           >
                             Request Campaign
                           </Link>
-                        </li> */}
-                        {/* <li>
+                        </li>
+                        <li>
                           <Link
                             to="/report"
                             className="block py-2 px-4 text-gray-700 hover:text-green-500"
@@ -208,7 +208,7 @@ function Navbar() {
                           >
                             Report Dumpgrounds
                           </Link>
-                        </li> */}
+                        </li>
                       </div>
                     )}
                   </div>
@@ -234,7 +234,7 @@ function Navbar() {
                 ) : (
                   <div className="sm:flex sm:gap-4">
                     <Link to="/profile" className="flex items-center">
-                      <a className="rounded-md bg-[#02391e] lg:px-5 px-3 py-2.5 text-sm font-medium text-white shadow">
+                      <a className="rounded-md bg-green-500 lg:px-5 px-3 py-2.5 text-sm font-medium text-white shadow">
                         Profile
                       </a>
                     </Link>
@@ -243,7 +243,7 @@ function Navbar() {
               ) : (
                 <div className="sm:flex sm:gap-4">
                   <Link to="/login" className="flex items-center">
-                    <a className="rounded-md bg-[#02391e] lg:px-5 px-3 py-2.5 text-sm font-medium text-white shadow">
+                    <a className="rounded-md bg-green-500 lg:px-5 px-3 py-2.5 text-sm font-medium text-white shadow">
                       Login
                     </a>
                   </Link>
@@ -352,7 +352,7 @@ function Navbar() {
                     Dashboard
                   </Link>
                 </li>
-                {/* <li>
+                <li>
                   <Link
                     to="/maps"
                     className="text-gray-500 hover:text-gray-700"
@@ -360,7 +360,7 @@ function Navbar() {
                   >
                     Maps
                   </Link>
-                </li> */}
+                </li>
                 <li>
                   <Link
                     to="/footprint"

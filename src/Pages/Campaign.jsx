@@ -60,8 +60,7 @@ function Campaign() {
         const todayDateString = today.toISOString().split("T")[0];
         const campaignQuery = query(
           collection(getFirestore(), "requests"),
-          where("date", ">", todayDateString),
-          where("approval", "==", "true")
+          [where("date", ">=", todayDateString), where("approval", "==", "true")]
         );
 
         const campaignSnapshot = await getDocs(campaignQuery);
@@ -160,7 +159,6 @@ function Campaign() {
               y:20,
               x:-25
              }}
-             whileHover={{scale:1.05}}
              whileInView={{
                opacity: 1,
                y:0,
@@ -240,7 +238,7 @@ function Campaign() {
                           className="text-l bg-green-500 text-white py-1 px-1 rounded-md hover:bg-green-600 focus:outline-none focus:shadow-outline-green active:bg-green-800 ml-auto flex items-center"
                           onClick={() => handleRegisterClick(req.id)}
                         >
-                          Register Now
+                          {selectedCampaignId === req.id ? "Registered" : "Register Now"}
                         </button>
 
                         {showModal && (
@@ -275,15 +273,6 @@ function Campaign() {
                       </div>
                     </div>
                   </div>
-                  {/* <div>
-                  
-                  <button
-                    onClick={() => handleJoinUs(req.id)}
-                    className="rounded-md border border-green-500 bg-green-500 text-white px-2   py-1.5 text-sm font-medium hover:bg-green-600"
-                  >
-                    Join 
-                  </button>
-                </div> */}
                 </div>
               </motion.article>
             ))}
