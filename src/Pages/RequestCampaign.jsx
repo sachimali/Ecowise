@@ -118,7 +118,7 @@ function RequestCampaign() {
         className="py-10 sm:py-10 lg:py-16 bg-cover bg-center relative"
         style={{
           backgroundImage:
-            'url("https://as1.ftcdn.net/v2/jpg/05/75/03/60/1000_F_575036010_MYbpCq6BTv8c2NECBvdiHRdxZ2KPAk4w.jpg")',
+            'url("https://images.pexels.com/photos/440731/pexels-photo-440731.jpeg")',
           backgroundPosition: "center",
           position: "relative",
         }}

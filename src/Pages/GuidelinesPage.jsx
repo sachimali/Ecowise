@@ -83,9 +83,9 @@ function GuidelinesPage() {
           >
             <div className="lg:w-1/2 lg:px-10 px-5 mb-10 lg:mb-0">
               <img
-                className="object-cover object-center rounded-lg mx-auto lg:mx-0 w-ful"
+                className="object-cover object-center rounded-lg mx-auto lg:mx-0 w-full"
                 alt="hero"
-                src="https://t3.ftcdn.net/jpg/05/81/60/08/360_F_581600829_FELbYAM9N9ubKyHjrWmt9jG4yNJOynFb.jpg"
+                src="https://images.unsplash.com/photo-1613858749733-3a3e456e3d9e?q=80&w=3540&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
               />
             </div>
             <div className="lg:w-1/2 lg:pl-10 lg:pr-5 md:pl-16 flex flex-col items-center justify-center text-center  h-full">

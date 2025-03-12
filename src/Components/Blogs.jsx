@@ -50,7 +50,7 @@ function Blogs() {
             <h1 className="text-3xl font-bold text-gray-900 sm:text-3xl pb-6">
               The Knowledge Hub
             </h1>
-            <p className="lg:w-2/3 mx-auto leading-relaxed text-base text-justify text-center">
+            <p className="lg:w-2/3 mx-auto leading-relaxed text-base text-center">
               Explore Insights, Inspiration, and In-Depth Articles in Our Blog
               Section.
             </p>

@@ -148,7 +148,7 @@ export default function Report() {
             <div>
               <div className="h-64 overflow-hidden rounded-lg bg-gray-100 shadow-lg md:h-auto">
                 <img
-                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeqfxFqEbDmfqohJEb4dS3Nl7xAn7Hx0oheKpx7-R7iiCJZZu7"
+                  src="https://images.unsplash.com/photo-1719754522973-0df0412be05e?q=80&w=3474&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
                   loading="lazy"
                   alt="Photo by Martin Sanchez"
                   className="h-full w-full object-cover object-center opacity-90"
@@ -156,13 +156,13 @@ export default function Report() {
               </div>
             </div>
 
-            <div className="flex flex-col justify-between alimd:pt-8 text-black">
-              <h2 className=" text-center text-4xl my-text font-fira-sans font-semibold md:text-center sm:py-8">
+            <div className="flex flex-col justify-between md:pt-8 text-black">
+              <h2 className=" text-center text-4xl my-text font-semibold md:text-center sm:py-8">
                 Report Improper Disposal!
                 {/* <span className="text-green-600">Greener</span>{" "} */}
               </h2>
 
-              <p className="text-center mb-6 sm:text-xl md:mb-8 md:py-6 text-grey-200 font-custom2">
+              <p className="text-center mb-3 sm:text-xl md:mb-4 md:py-6 text-grey-200 font-custom2">
                 "Make a positive impact with our curated selection of
                 eco-friendly products. Join us in the journey towards a greener
                 tomorrow, where every choice matters. Explore sustainable
@@ -170,7 +170,7 @@ export default function Report() {
                 can lead to a significant difference!"
               </p>
 
-              <div className="flex items-center justify-center mt-6">
+              <div className="flex items-center justify-center mt-2">
                 <h2 className="mb-2 text-center text-4xl font-semibold my-text font-custom md:mb-4 md:text-center text-white">
                   <span className="text-green-800">Empower</span> |{" "}
                   <span className="text-green-600">Inspire</span> |{" "}

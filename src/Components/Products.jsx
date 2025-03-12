@@ -44,7 +44,7 @@ function Products() {
             <h1 className="text-3xl font-bold text-gray-900 sm:text-3xl pb-6">
               Shop our Eco-friendly Products
             </h1>
-            <p className="lg:w-2/3 mx-auto leading-relaxed text-base text-justify text-center">
+            <p className="lg:w-2/3 mx-auto leading-relaxed text-base text-center">
               Embrace a Greener Lifestyle, Embody Eco-Friendly Choices;
               Together, Let's Nourish Our Planet, Conserve Resources, and
               Cultivate a Sustainable Legacy for Generations to Come.

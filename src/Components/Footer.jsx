@@ -3,240 +3,7 @@ import { Link } from "react-router-dom";
 
 function Footer() {
   return (
-    // <footer class="text-gray-600 body-font shadow-lg">
-    //   <div class="container px-5 py-5 mx-auto">
-    //     <div class="flex flex-wrap md:text-left text-center order-first ">
-    //       <div class="lg:w-1/4 md:w-1/2 w-full text  text-left">
-    //         <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">
-    //           CATEGORY
-    //         </h2>
-    //         <nav class="list-none mb-10">
-    //         <li>
-    //             <Link
-    //               to="/about"
-    //               className="text-gray-600 hover:text-gray-800"
-    //             >
-    //               About Us
-    //             </Link>
-    //           </li>
-    //         <li>
-    //             <Link
-    //               to="/about"
-    //               className="text-gray-600 hover:text-gray-800"
-    //             >
-    //               Contact Us
-    //             </Link>
-    //           </li>
-    //         <li>
-    //             <Link
-    //               to="/stats"
-    //               className="text-gray-600 hover:text-gray-800"
-    //             >
-    //               Statistics
-    //             </Link>
-    //           </li>
-
-    //         </nav>
-    //       </div>
-    //       <div class="lg:w-1/4 md:w-1/2 w-full px-4 text  text-left" >
-    //         <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">
-    //           OUR SERVICES
-    //         </h2>
-    //         <nav class="list-none mb-10">
-    //           <li>
-    //             <Link
-    //               to="/ecommerce"
-    //               className="text-gray-600 hover:text-gray-800"
-    //             >
-    //               Eco-friendly products
-    //             </Link>
-    //           </li>
-    //           <li>
-    //             <Link to="/requestcampaign" className="text-gray-600 hover:text-gray-800">
-    //               Request Campaigns
-    //             </Link>
-    //           </li>
-    //           <li>
-    //             <Link
-    //               to="/campaign"
-    //               className="text-gray-600 hover:text-gray-800"
-    //             >
-    //               Campaigns
-    //             </Link>
-    //           </li>
-    //           <li>
-    //             <Link
-    //               to="/guideline"
-    //               className="text-gray-600 hover:text-gray-800"
-    //             >
-    //               Guidelines
-    //             </Link>
-    //           </li>
-
-    //         </nav>
-    //       </div>
-    //       <div class="lg:w-1/4 md:w-1/2 w-full px-4 text  text-left">
-    //         <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">
-    //           OUR SERVICES
-    //         </h2>
-    //         <nav class="list-none mb-10">
-    //           <li>
-    //             <Link
-    //               to="/footprint"
-    //               className="text-gray-600 hover:text-gray-800"
-    //             >
-    //               Carbon Footprints
-    //             </Link>
-    //           </li>
-    //           <li>
-    //             <Link
-    //               to="/report"
-    //               className="text-gray-600 hover:text-gray-800"
-    //             >
-    //               Report problems
-    //             </Link>
-    //           </li>
-
-    //           <li>
-    //             <Link to="/maps" className="text-gray-600 hover:text-gray-800">
-    //               Bin locations
-    //             </Link>
-    //           </li>
-
-    //           <li>
-    //             <Link to="/blogs" className="text-gray-600 hover:text-gray-800">
-    //               Blogs
-    //             </Link>
-    //           </li>
-    //         </nav>
-    //       </div>
-
-    //       <div class="lg:w-1/4 md:w-1/2 w-full px-4">
-    //         <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">
-    //           SUBSCRIBE
-    //         </h2>
-    //         <div class="flex xl:flex-nowrap md:flex-nowrap lg:flex-wrap flex-wrap justify-center items-end md:justify-start">
-    //           <div class="relative w-40 sm:w-auto xl:mr-4 lg:mr-0 sm:mr-4 mr-2">
-    //             <label
-    //               for="footer-field"
-    //               class="leading-7 text-sm text-gray-600"
-    //             >
-    //               Placeholder
-    //             </label>
-    //             <input
-    //               type="text"
-    //               id="footer-field"
-    //               name="footer-field"
-    //               class="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300 focus:bg-transparent focus:ring-2 focus:ring-indigo-200 focus:border-indigo-500 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out"
-    //             />
-    //           </div>
-    //           <button class="lg:mt-2 xl:mt-0 flex-shrink-0 inline-flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded">
-    //             Button
-    //           </button>
-    //         </div>
-    //         <p class="text-gray-500 text-sm mt-2 md:text-left text-center">
-    //           Bitters chicharrones fanny pack
-    //           <br class="lg:block hidden" />
-    //           waistcoat green juice
-    //         </p>
-    //       </div>
-    //     </div>
-    //   </div>
-    //   <div class="bg-gray-100">
-    //     <div class="container px-5 py-6 mx-auto flex items-center sm:flex-row flex-col">
-    //       <a class="flex title-font font-medium items-center md:justify-start justify-center text-gray-900">
-    //         <svg
-    //           xmlns="http://www.w3.org/2000/svg"
-    //           fill="none"
-    //           stroke="currentColor"
-    //           stroke-linecap="round"
-    //           stroke-linejoin="round"
-    //           stroke-width="2"
-    //           class="w-10 my-2 h-10 text-white p-2 bg-indigo-500 rounded-full"
-    //           viewBox="0 0 24 24"
-    //         >
-    //           <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
-    //         </svg>
-    //         <span class="ml-3 text-xl">Waste Wise Web</span>
-    //       </a>
-    //       <p class="text-sm text-gray-500 sm:ml-6 sm:mt-0 mt-4">
-    //         Developed with ❤️ by Coding Gurus
-    //         <a
-    //           href="https://twitter.com/knyttneve"
-    //           rel="noopener noreferrer"
-    //           class="text-gray-600 ml-1"
-    //           target="_blank"
-    //         >
-    //           @knyttneve
-    //         </a>
-    //       </p>
-    //       <span class="inline-flex sm:ml-auto sm:mt-0 mt-4 justify-center sm:justify-start">
-    //         <a class="text-gray-500">
-    //           <svg
-    //             fill="currentColor"
-    //             stroke-linecap="round"
-    //             stroke-linejoin="round"
-    //             stroke-width="2"
-    //             class="w-5 h-5"
-    //             viewBox="0 0 24 24"
-    //           >
-    //             <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path>
-    //           </svg>
-    //         </a>
-    //         <a class="ml-3 text-gray-500">
-    //           <svg
-    //             fill="currentColor"
-    //             stroke-linecap="round"
-    //             stroke-linejoin="round"
-    //             stroke-width="2"
-    //             class="w-5 h-5"
-    //             viewBox="0 0 24 24"
-    //           >
-    //             <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path>
-    //           </svg>
-    //         </a>
-    //         <a class="ml-3 text-gray-500">
-    //           <svg
-    //             fill="none"
-    //             stroke="currentColor"
-    //             stroke-linecap="round"
-    //             stroke-linejoin="round"
-    //             stroke-width="2"
-    //             class="w-5 h-5"
-    //             viewBox="0 0 24 24"
-    //           >
-    //             <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
-    //             <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zm1.5-4.87h.01"></path>
-    //           </svg>
-    //         </a>
-    //         <a class="ml-3 text-gray-500">
-    //           <svg
-    //             fill="currentColor"
-    //             stroke="currentColor"
-    //             stroke-linecap="round"
-    //             stroke-linejoin="round"
-    //             stroke-width="0"
-    //             class="w-5 h-5"
-    //             viewBox="0 0 24 24"
-    //           >
-    //             <path
-    //               stroke="none"
-    //               d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"
-    //             ></path>
-    //             <circle cx="4" cy="4" r="2" stroke="none"></circle>
-    //           </svg>
-    //         </a>
-    //       </span>
-    //     </div>
-    //   </div>
-    // </footer>
     <>
-      {/*
-  Heads up! 👋
-
-  This component comes with some `rtl` classes. Please remove them if they are not needed in your project.
-*/}
-
       <footer
       // className="border-t-2 border-black "
       >
@@ -247,31 +14,7 @@ function Footer() {
                 <div className="flex-1 md:flex md:items-center md:gap-12 flex item-center">
                   <div>
                     <div className="flex font-medium items-center justify-center  text-gray-900  md:mb-0">
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        xmlnsXlink="http://www.w3.org/1999/xlink"
-                        viewBox="0 0 375 374.999991"
-                        preserveAspectRatio="xMidYMid meet"
-                        version="1.0"
-                        className="rounded-full w-10 h-10 "
-                      >
-                        <defs>
-                          <clipPath id="fb66969001">
-                            <path
-                              d="M 12.023438 83.3125 L 363 83.3125 L 363 291.8125 L 12.023438 291.8125 Z M 12.023438 83.3125 "
-                              clipRule="nonzero"
-                            />
-                          </clipPath>
-                        </defs>
-                        <g clipPath="url(#fb66969001)">
-                          <path
-                            fill="#00bf63"
-                            d="M 12.164062 83.3125 L 133.707031 291.683594 L 187.5 198.964844 L 241.503906 291.683594 L 362.835938 83.3125 L 284.496094 83.3125 L 228.179688 180.308594 L 239.609375 200.015625 L 295.929688 103.4375 L 328.121094 103.4375 L 241.503906 251.84375 L 199.140625 179.253906 L 255.039062 83.3125 L 231.753906 83.3125 L 187.5 159.335938 L 143.246094 83.3125 L 120.171875 83.3125 L 176.066406 179.253906 L 133.707031 251.84375 L 47.089844 103.4375 L 76.546875 103.4375 L 132.863281 200.015625 L 144.507812 180.308594 L 87.976562 83.3125 Z M 12.164062 83.3125 "
-                            fillOpacity="1"
-                            fillRule="nonzero"
-                          />
-                        </g>
-                      </svg>
+                      
                       <span className="ml-3 text-xl">EcoWise</span>
                     </div>
 
@@ -338,12 +81,12 @@ function Footer() {
                   >
                     <span className="sr-only">Twitter</span>
                     <svg
-                      className="h-6 w-6"
-                      fill="currentColor"
-                      viewBox="0 0 24 24"
-                      aria-hidden="true"
-                    >
-                      <path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84" />
+                    className="h-6 w-6"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    xmlns="http://www.w3.org/2000/svg" >
+                      <path fillRule="evenodd" clipRule="evenodd" d="M17.6874 3.0625L12.6907 8.77425L8.37045 3.0625H2.11328L9.58961 12.8387L2.50378 20.9375H5.53795L11.0068 14.6886L15.7863 20.9375H21.8885L14.095 10.6342L20.7198 3.0625H17.6874ZM16.6232 19.1225L5.65436 4.78217H7.45745L18.3034 19.1225H16.6232Z"></path>
                     </svg>
                   </a>
                 </li>
@@ -355,18 +98,14 @@ function Footer() {
                     target="_blank"
                     className="text-teal-700 transition hover:text-teal-700/75"
                   >
-                    <span className="sr-only">GitHub</span>
-                    <svg
-                      className="h-6 w-6"
-                      fill="currentColor"
-                      viewBox="0 0 24 24"
-                      aria-hidden="true"
-                    >
-                      <path
-                        fillRule="evenodd"
-                        d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
-                        clipRule="evenodd"
-                      />
+                    <span className="sr-only">linkedin</span>
+                    <svg 
+                    className="h-6 w-6"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    xmlns="http://www.w3.org/2000/svg" >
+                      <path fillRule="evenodd" clipRule="evenodd" d="M18.3362 18.339H15.6707V14.1622C15.6707 13.1662 15.6505 11.8845 14.2817 11.8845C12.892 11.8845 12.6797 12.9683 12.6797 14.0887V18.339H10.0142V9.75H12.5747V10.9207H12.6092C12.967 10.2457 13.837 9.53325 15.1367 9.53325C17.8375 9.53325 18.337 11.3108 18.337 13.6245V18.339H18.3362ZM7.00373 8.57475C6.14573 8.57475 5.45648 7.88025 5.45648 7.026C5.45648 6.1725 6.14648 5.47875 7.00373 5.47875C7.85873 5.47875 8.55173 6.1725 8.55173 7.026C8.55173 7.88025 7.85798 8.57475 7.00373 8.57475ZM8.34023 18.339H5.66723V9.75H8.34023V18.339ZM19.6697 3H4.32923C3.59498 3 3.00098 3.5805 3.00098 4.29675V19.7033C3.00098 20.4202 3.59498 21 4.32923 21H19.6675C20.401 21 21.001 20.4202 21.001 19.7033V4.29675C21.001 3.5805 20.401 3 19.6675 3H19.6697Z"></path>
                     </svg>
                   </a>
                 </li>
@@ -378,18 +117,14 @@ function Footer() {
                     target="_blank"
                     className="text-teal-700 transition hover:text-teal-700/75"
                   >
-                    <span className="sr-only">Dribbble</span>
-                    <svg
-                      className="h-6 w-6"
-                      fill="currentColor"
-                      viewBox="0 0 24 24"
-                      aria-hidden="true"
-                    >
-                      <path
-                        fillRule="evenodd"
-                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10c5.51 0 10-4.48 10-10S17.51 2 12 2zm6.605 4.61a8.502 8.502 0 011.93 5.314c-.281-.054-3.101-.629-5.943-.271-.065-.141-.12-.293-.184-.445a25.416 25.416 0 00-.564-1.236c3.145-1.28 4.577-3.124 4.761-3.362zM12 3.475c2.17 0 4.154.813 5.662 2.148-.152.216-1.443 1.941-4.48 3.08-1.399-2.57-2.95-4.675-3.189-5A8.687 8.687 0 0112 3.475zm-3.633.803a53.896 53.896 0 013.167 4.935c-3.992 1.063-7.517 1.04-7.896 1.04a8.581 8.581 0 014.729-5.975zM3.453 12.01v-.26c.37.01 4.512.065 8.775-1.215.25.477.477.965.694 1.453-.109.033-.228.065-.336.098-4.404 1.42-6.747 5.303-6.942 5.629a8.522 8.522 0 01-2.19-5.705zM12 20.547a8.482 8.482 0 01-5.239-1.8c.152-.315 1.888-3.656 6.703-5.337.022-.01.033-.01.054-.022a35.318 35.318 0 011.823 6.475 8.4 8.4 0 01-3.341.684zm4.761-1.465c-.086-.52-.542-3.015-1.659-6.084 2.679-.423 5.022.271 5.314.369a8.468 8.468 0 01-3.655 5.715z"
-                        clipRule="evenodd"
-                      />
+                    <span className="sr-only">Mail</span>
+                    <svg 
+                    className="h-6 w-6"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    xmlns="http://www.w3.org/2000/svg" >
+                      <path fillRule="evenodd" clipRule="evenodd" d="M20.7134 8.12811L20.4668 8.69379C20.2864 9.10792 19.7136 9.10792 19.5331 8.69379L19.2866 8.12811C18.8471 7.11947 18.0555 6.31641 17.0677 5.87708L16.308 5.53922C15.8973 5.35653 15.8973 4.75881 16.308 4.57612L17.0252 4.25714C18.0384 3.80651 18.8442 2.97373 19.2761 1.93083L19.5293 1.31953C19.7058 0.893489 20.2942 0.893489 20.4706 1.31953L20.7238 1.93083C21.1558 2.97373 21.9616 3.80651 22.9748 4.25714L23.6919 4.57612C24.1027 4.75881 24.1027 5.35653 23.6919 5.53922L22.9323 5.87708C21.9445 6.31641 21.1529 7.11947 20.7134 8.12811ZM2 4C2 3.44772 2.44772 3 3 3H14V5H4.5052L12 11.662L16.3981 7.75259L17.7269 9.24741L12 14.338L4 7.22684V19H20V11H22V20C22 20.5523 21.5523 21 21 21H3C2.44772 21 2 20.5523 2 20V4Z"></path>
                     </svg>
                   </a>
                 </li>
@@ -422,7 +157,7 @@ function Footer() {
                   <li>
                     <Link
                       className="text-gray-700 transition hover:text-green-500"
-                      to="/stats"
+                      to="#"
                     >
                       Contact Us
                     </Link>

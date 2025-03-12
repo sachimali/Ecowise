@@ -138,42 +138,7 @@ function Footprint() {
     <>
       <div>
         <Navbar />
-      </div>
-      <div className="py-6 sm:py-8 lg:py-12 " style={{ background: "#E2F5D2" }}>
-        <div className="mx-auto max-w-screen-xl px-4 md:px-8">
-          <div className="grid gap-8 md:grid-cols-2 lg:gap-12">
-            <div>
-              <div className="overflow-hidden rounded-lg bg-green-100 shadow-lg">
-                <img
-                  src="https://img.freepik.com/premium-photo/ecology-environment-sustainable-concept-hand-man-holding-with-environment-icons_112554-867.jpg?w=900"                alt="Photo by Martin Sanchez"
-                  className="h-full w-full object-center"
-                />
-              </div>
-            </div>
-            <div className="flex flex-col justify-between alimd:pt-8 text-black">
-              <h2 className="mb-4 text-center text-4xl my-text font-fira-sans font-semibold md:text-center">
-                Calculate your{" "}
-                <span className="text-green-600">Carbon-footprints</span> and
-                make a difference!
-              </h2>
-
-              <p className="mb-6 text-center sm:text-xl md:mb-8 text-white-900 ">
-                Welcome to our carbon footprint calculator! Take the first step
-                towards a more sustainable future by measuring your impact.
-                Every calculation counts towards a greener planet. Join us today
-                and make a difference!
-              </p>
-
-              <div className="flex items-center justify-center mt-6">
-                {/* <button className="px-4 py-2 bg-green-500 text-white font-bold rounded-md hover:bg-green-600 focus:outline-none focus:ring-2 focus:ring-green-500 focus:ring-offset-2">
-                    Shop Now
-                  </button> */}
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
+      </div>     
       <div className="bg-white py-6 sm:py-8 lg:py-12">
         <div className="mx-auto max-w-screen-2xl px-4 md:px-8">
           <div className="mb-10 md:mb-16">
