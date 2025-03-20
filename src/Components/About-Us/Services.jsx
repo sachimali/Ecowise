@@ -111,10 +111,10 @@ export default function Services() {
                 <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
               </svg>
 
-              <h2 className="mt-4 text-xl font-bold text-black ">Guideline</h2>
+              <h2 className="mt-4 text-xl font-bold text-black ">Waste Classification</h2>
 
               <p className="mt-1 text-sm text-gray-700">
-              Empowering Responsible Practices. Access our manuals and guidelines for waste management, offering practical insights and best practices to minimize environmental impact.
+              Smart Waste Identification. Instantly classify waste using AI-powered recognition, helping you sort recyclables, organics, and hazardous materials for proper disposal.
               </p>
             </Link>
 
