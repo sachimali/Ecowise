@@ -31,12 +31,12 @@ function Banner() {
         >
           <div className="container px-2 sm:px-5 py-10 sm:py-25 max-w-screen-sm sm:max-w-3xl text-center bg-gray-100 p-5 sm:p-10 bg-opacity-50 rounded-xl shadow-white">
             <h1 className="text-3xl sm:text-4xl font-extrabold text-green-900 m-3">
-              Embrace a Greener Tomorrow
+            Towards a Sustainable Future
             </h1>
             <p className="mt-4 sm:text-xl/relaxed font-bold italic text-green-800">
-              "Make a positive impact with our eco-friendly products. Join us in
-              the journey towards a greener tomorrow, where every choice
-              matters."
+              "Choose eco-friendly solutions and 
+              be a part of the movement for a cleaner, greener planet. 
+              Every action counts toward a better tomorrow."
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-4">
               <Link
