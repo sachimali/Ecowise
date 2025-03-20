@@ -7,6 +7,7 @@ import Blogs from "../Components/Blogs";
 import Navbar from "../Components/Navbar";
 import FAQ from "../Components/FAQ";
 import Testimonial from "../Components/Testimonial";
+import Services from "../Components/About-Us/Services";
 import Preloader from "../Components/Preloader"; 
 
 function LandingPage() {
@@ -21,6 +22,7 @@ function LandingPage() {
           <Navbar />
           <Banner />
           <StatsView />
+          <Services />
           <Products />
           <Blogs />
           <Testimonial/>

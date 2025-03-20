@@ -6,7 +6,7 @@ import video from "../assets/videoBG.mp4";
 
 function Banner() {
   return (
-    <div className="relative h-[70vh] overflow-hidden">
+    <div className="relative h-[100vh] overflow-hidden">
       <video
         className="absolute inset-0 w-full h-full object-cover"
         autoPlay

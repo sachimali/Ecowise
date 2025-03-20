@@ -76,7 +76,7 @@ function Navbar() {
          <div className="md:flex md:items-center md:gap-12">
          <nav aria-label="Global" className="hidden md:block">
            <ul className="flex items-center gap-6 text-sm uppercase">
-           <li>
+           {/* <li>
              <a>
              {" "}
             <Link
@@ -87,7 +87,7 @@ function Navbar() {
               About
             </Link>{" "}
             </a>
-          </li>
+          </li> */}
 
           <li>
             <a>
@@ -126,7 +126,7 @@ function Navbar() {
                     </Link>{" "}
                   </a>
                 </li>
-                <li>
+                {/* <li>
                   <a>
                     {" "}
                     <Link
@@ -137,7 +137,7 @@ function Navbar() {
                       Guides
                     </Link>{" "}
                   </a>
-                </li>
+                </li> */}
                 <li>
                   <div className="relative">
                     <div
@@ -173,6 +173,15 @@ function Navbar() {
                         className="absolute end-0 z-10 mt-2 w-40 rounded-md border border-gray-100 bg-white shadow-lg"
                         role="menu"
                       >
+                        <li>
+                          <Link
+                            to="/"
+                            className="block py-2 px-4 text-gray-700 hover:text-green-500"
+                            style={{ textDecoration: "none" }}
+                          >
+                            Waste Classification Model
+                          </Link>
+                        </li>
                         <li>
                           <Link
                             to="/maps"

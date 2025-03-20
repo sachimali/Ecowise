@@ -1,18 +1,18 @@
-import { useState } from "react";
-import reactLogo from "./assets/react.svg";
-import viteLogo from "/vite.svg";
+// import { useState } from "react";
+// import reactLogo from "./assets/react.svg";
+// import viteLogo from "/vite.svg";
 import "./App.css";
-import Header from "./Components/Header";
+// import Header from "./Components/Header";
 import LandingPage from "./Pages/LandingPage";
 import { BrowserRouter, Route, Routes, Navigate } from "react-router-dom";
-import AboutPage from "./Pages/AboutPage";
+// import AboutPage from "./Pages/AboutPage";
 import Ecommerce from "./Pages/Ecommerce";
-// import Header from "./Components/Header";
+import Header from "./Components/Header";
 import Login from "./Pages/Login";
 import SignUpPage from "./Pages/SignUpPage";
-import Stats from "./Pages/Stats";
+// import Stats from "./Pages/Stats";
 import Report from "./Pages/Report";
-import GuidelinesPage from "./Pages/GuidelinesPage";
+// import GuidelinesPage from "./Pages/GuidelinesPage";
 import Blogs from "./Pages/Blogs";
 import Readblog from "./Pages/Readblog";
 import AddBlog from "./Pages/Addblog";
@@ -21,7 +21,7 @@ import UserProfile from "./Pages/UserProfile";
 import RequestCampaign from "./Pages/RequestCampaign";
 import Registration from "./Pages/Registration";
 import Maps from "./Components/Maps";
-import Loader from "./Components/Loader";
+// import Loader from "./Components/Loader";
 import Footprint from "./Pages/FootPrint";
 import Campaign from "./Pages/Campaign";
 import ProtectedRoute from "./Components/ProtectedRoute";
@@ -43,7 +43,6 @@ function App() {
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<LandingPage />} />
-          <Route path="/about" element={<AboutPage />} />
           <Route path="/ecommerce" element={<Ecommerce />} />
           <Route path="/login" element={<Login />} />
           <Route path="/signup" element={<SignUpPage />} />
@@ -55,16 +54,8 @@ function App() {
               </ProtectedRoute>
             }
           />
-          {/* <Route path="/stats" element={<Stats />} /> */}
           <Route path="/report" element={<Report />} />
-          <Route
-            path="/guideline"
-            element={
-              <ProtectedRoute user={username} route="/login">
-                <GuidelinesPage />{" "}
-              </ProtectedRoute>
-            }
-          />
+          
           <Route path="/blogs" element={<Blogs />} />
           <Route
             path="/readblog/:id"
