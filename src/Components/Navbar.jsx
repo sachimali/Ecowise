@@ -62,7 +62,7 @@ function Navbar() {
              // onMouseOut={e => e.currentTarget.src = Logo}
            />
            <span
-             className="text-3xl text-green-500  hover:text-green-700 italic font-bold"
+             className="text-3xl text-[#02391e]  hover:text-[#99e631] italic font-bold"
              style={{ textDecoration: "none" }}
              onMouseOver={() => document.getElementById('logo').src = LogoL}
              onMouseOut={() => document.getElementById('logo').src = Logo}

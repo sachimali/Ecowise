@@ -86,10 +86,8 @@ function StatsView() {
               Statistical Overview
             </h1>
             <p className="lg:w-2/3 mx-auto leading-relaxed text-base text-center">
-              Waste Wise Web is committed to addressing environmental concerns
-              by providing real-time and accurate statistics, fostering
-              awareness, and contributing to solutions for a sustainable and
-              eco-friendly future.
+            With EcoWise, stay informed, take action, and be the change—because a 
+            sustainable future starts with knowledge, conscious choices, and collective impact.
             </p>
           </div>
           <div className="flex flex-wrap justify-center">
@@ -119,7 +117,7 @@ function StatsView() {
             >
               <div className="px-8 py-6 border border-black rounded-lg shadow-md bg-white/40 text-center">
                 <h2 className="text-lg sm:text-xl text-gray-900 font-medium title-font mb-2 text-center">
-                  Completed Campaigns
+                Air Quality Index
                 </h2>
                 <p className="leading-relaxed mb-4 text-center text-xl md:text-4xl font-extrabold">
                   <motion.span>{roundedCompleted}</motion.span>
@@ -152,7 +150,7 @@ function StatsView() {
             >
               <div className="px-8 py-6 border border-black rounded-lg shadow-md bg-white/40 text-center">
                 <h2 className="text-lg sm:text-xl text-gray-900 font-medium title-font mb-2 text-center">
-                  Open Campaigns
+                Air Quality Index
                 </h2>
                 <p className="leading-relaxed mb-4 text-center text-xl md:text-4xl font-extrabold">
                   <motion.span>{roundedToday}</motion.span>
@@ -185,7 +183,7 @@ function StatsView() {
             >
               <div className="px-8 py-6 border border-black rounded-lg shadow-md bg-white/40 text-center">
                 <h2 className="text-lg sm:text-xl text-gray-900 font-medium title-font mb-2 text-center">
-                  Upcoming Campaigns
+                  Air Quality Index
                 </h2>
                 <p className="leading-relaxed mb-4 text-center text-xl md:text-4xl font-extrabold">
                   <motion.span>{roundedUpcoming}</motion.span>
