@@ -4,7 +4,10 @@ import { Link } from "react-router-dom";
 export default function Services() {
   return (
     <div>
-      <section className="text-black" style={{ backgroundColor: "#F9FDF5" }}>
+      <section className="text-black" style={{ background: "#E2F5D2" }}>
+        <div className="h-1 bg-gray-200 rounded overflow-hidden md:w-5/6 mx-auto">
+          <div className="w-ful h-full bg-green-500"></div>
+        </div>
         <div className="mx-auto max-w-screen-xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8 lg:py-16">
           <div className="mx-auto max-w-lg text-center md:w-8/12">
             <h2 className="text-3xl font-bold sm:text-4xl ">Our Services</h2>
@@ -34,7 +37,7 @@ export default function Services() {
               <h2 className="mt-4 text-xl font-bold text-black ">Campaigns</h2>
 
               <p className="mt-1 text-sm text-gray-700">
-              Empowering Change Through Community Action. Join our campaigns to request clean-up initiatives or participate in ongoing efforts to make Mumbai cleaner and greener
+                Empowering Change Through Community Action. Join our campaigns to request clean-up initiatives or participate in ongoing efforts to make Mumbai cleaner and greener
               </p>
             </Link>
 
@@ -61,7 +64,7 @@ export default function Services() {
               <h2 className="mt-4 text-xl font-bold text-black ">Maps</h2>
 
               <p className="mt-1 text-sm text-gray-700">
-              Navigate Sustainability Effortlessly. Explore our interactive maps to locate nearby bins, recyclers, e-waste collection points, and connect with local ragpickers for responsible waste disposal.
+                Navigate Sustainability Effortlessly. Explore our interactive maps to locate nearby bins, recyclers, e-waste collection points, and connect with local ragpickers for responsible waste disposal.
               </p>
             </Link>
 
@@ -87,7 +90,7 @@ export default function Services() {
               <h2 className="mt-4 text-xl font-bold text-black ">Blogs</h2>
 
               <p className="mt-1 text-sm text-gray-700">
-              Knowledge for a Sustainable Future. Dive into our collection of insightful blogs covering topics on waste management, environmental conservation, and sustainable living practices.
+                Knowledge for a Sustainable Future. Dive into our collection of insightful blogs covering topics on waste management, environmental conservation, and sustainable living practices.
               </p>
             </Link>
 
@@ -114,7 +117,7 @@ export default function Services() {
               <h2 className="mt-4 text-xl font-bold text-black ">Guideline</h2>
 
               <p className="mt-1 text-sm text-gray-700">
-              Empowering Responsible Practices. Access our manuals and guidelines for waste management, offering practical insights and best practices to minimize environmental impact.
+                Empowering Responsible Practices. Access our manuals and guidelines for waste management, offering practical insights and best practices to minimize environmental impact.
               </p>
             </Link>
 
@@ -147,7 +150,7 @@ export default function Services() {
               </h2>
 
               <p className="mt-1 text-sm text-gray-700">
-              Measure Your Environmental Impact. Calculate your carbon footprint with our user-friendly tool, empowering individuals to understand and reduce their contribution to climate change.
+                Measure Your Environmental Impact. Calculate your carbon footprint with our user-friendly tool, empowering individuals to understand and reduce their contribution to climate change.
               </p>
             </Link>
 
@@ -177,7 +180,7 @@ export default function Services() {
               </h2>
 
               <p className="mt-1 text-sm text-gray-700">
-              Shop Responsibly, Live Sustainably. Discover eco-friendly products with our calculator, helping you make informed choices that benefit both you and the planet.
+                Shop Responsibly, Live Sustainably. Discover eco-friendly products with our calculator, helping you make informed choices that benefit both you and the planet.
               </p>
             </Link>
           </div>

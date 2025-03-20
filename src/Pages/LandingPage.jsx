@@ -5,18 +5,14 @@ import Footer from "../Components/Footer";
 import Products from "../Components/Products";
 import Blogs from "../Components/Blogs";
 import Navbar from "../Components/Navbar";
-import FAQ from "../Components/FAQ";
 import Testimonial from "../Components/Testimonial";
 import Services from "../Components/About-Us/Services";
-import Preloader from "../Components/Preloader"; 
 
 function LandingPage() {
   const [isLoaded, setIsLoaded] = useState(false);
 
   return (
     <div>
-      {/* {!isLoaded && <Preloader setIsLoaded={setIsLoaded} />} */}
-     
       {(
         <>
           <Navbar />
@@ -26,7 +22,6 @@ function LandingPage() {
           <Products />
           <Blogs />
           <Testimonial/>
-          {/* <FAQ /> */}
           <Footer />
         </>
       )}

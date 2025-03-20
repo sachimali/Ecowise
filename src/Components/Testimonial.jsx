@@ -36,10 +36,9 @@ export default function Testimonial() {
           <div className="h-1 bg-gray-200  rounded overflow-hidden">
         <div className="w-ful h-full bg-green-500"></div>
       </div>
-        <h1 className="mt-2 p-2 text-center text-2xl font-bold text-gray-800 md:mb-6 lg:text-3xl">
-          Our Testimonials
+        <h1 className="mt-2 p-2 text-center text-2xl font-bold text-gray-800 md:mb-6 lg:text-3xl"> Feedbacks
         </h1>
-        <p className="lg:w-2/3 mx-auto leading-relaxed text-base text-justify text-center">
+        <p className="lg:w-2/3 mx-auto leading-relaxed text-base text-center">
           Here's what our users have to say about their experience with our
             </p>
       </div>

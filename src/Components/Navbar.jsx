@@ -200,24 +200,8 @@ function Navbar() {
                             Carbon Footprint
                           </Link>
                         </li>
-                        <li>
-                          <Link
-                            to="/requestcampaign"
-                            className="block py-2 px-4 text-gray-700 hover:text-green-500"
-                            style={{ textDecoration: "none" }}
-                          >
-                            Request Campaign
-                          </Link>
-                        </li>
-                        <li>
-                          <Link
-                            to="/report"
-                            className="block py-2 px-4 text-gray-700 hover:text-green-500"
-                            style={{ textDecoration: "none" }}
-                          >
-                            Report Dumpgrounds
-                          </Link>
-                        </li>
+                        
+                        
                       </div>
                     )}
                   </div>
