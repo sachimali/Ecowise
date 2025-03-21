@@ -129,18 +129,6 @@ function RequestCampaign() {
               <h2 className="mb-2 text-center text-4xl my-text font-custom font-semibold text-green-900 md:mb-4 md:text-center shadow-xl">
                 "Raise the Campaign for a Better Cause!"
               </h2>
-
-              <p className="mb-6 text-center sm:text-xl md:mb-8 text-green-900 font-custom2">
-                Welcome to our community-driven initiative where positive change
-                begins with you. We invite you to embark on a journey to make a
-                lasting impact. By raising this campaign, you're not just
-                advocating for a cause, but you're actively contributing to the
-                betterment of our society. Your support ensures that together,
-                we can create a brighter and more sustainable future. Every
-                donation, every share, and every voice raised in support brings
-                us one step closer to our shared goals. Join us today, and let's
-                make a difference that lasts a lifetime!
-              </p>
               <h2 className="mb-2 text-center text-4xl font-semibold my-text font-custom md:mb-4 md:text-center text-white">
                 <span className="text-green-800">Empower</span> |{" "}
                 <span className="text-green-800">Inspire</span> |{" "}
@@ -415,9 +403,7 @@ function RequestCampaign() {
         </div>
       </div>
 
-      <div>
-        <Footer />
-      </div>
+      
     </>
   );
 }

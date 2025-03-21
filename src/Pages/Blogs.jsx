@@ -53,7 +53,7 @@ export default function Blogs() {
       <div>
         <Header />
       </div>
-      <div style={{ background: "#E2F5D2" }}>
+      <div style={{ background: "#E2F5D2", height: "100vh" }} >
         <header className="">
           <div className="mx-auto max-w-screen-xl px-4 sm:px-6 pt-6 lg:px-8">
             <div className="sm:flex sm:items-center sm:justify-between">
@@ -62,10 +62,10 @@ export default function Blogs() {
                   Explore Blogs
                 </h1>
 
-                <p className="mt-1.5 text-sm text-gray-500">
+                {/* <p className="mt-1.5 text-sm text-gray-500">
                   Discover fascinating insights about waste management and its
                   importance.
-                </p>
+                </p> */}
               </div>
 
               <div className="mt-4 flex flex-col gap-4 sm:mt-0 sm:flex-row sm:items-center">
@@ -95,7 +95,7 @@ export default function Blogs() {
           </div>
         </header>
 
-        <div className="md:px-20 m-5 grid gap-4 sm:grid-cols-2 md:gap-6 lg:grid-cols-3 xl:grid-cols-4 xl:gap-8">
+        <div className="md:px-20 m-1 grid gap-4 sm:grid-cols-2 md:gap-6 lg:grid-cols-3 xl:grid-cols-4 xl:gap-8">
       <AnimatePresence>
         {blogs.map((blog,index) => (
           <motion.div
@@ -158,7 +158,6 @@ export default function Blogs() {
     </div>
         
       </div>
-      <Footer />
     </>
   );
 }
