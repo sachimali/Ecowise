@@ -134,7 +134,20 @@ function Campaign() {
       <Navbar />
       <div style={{ background: "#E2F5D2" }}>
         <div className="mx-auto max-w-screen-xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8 lg:py-16 ">
-          <div className="my-2">
+          <div className="flex flex-col text-center w-full mb-20">
+            
+            <h1 className="text-2xl font-bold text-gray-900 sm:text-3xl py-3">
+              Upcoming Campaigns
+            </h1>
+            <p className="lg:w-2/3 mx-auto leading-relaxed ">
+              Empower change, ignite purpose! Join our upcoming campaigns as a
+              volunteer, and let's weave the threads of impact together. Your
+              time, passion, and dedication are the catalysts for a brighter
+              tomorrow. Together, we can turn aspirations into actions and make
+              a lasting difference in the world.
+            </p>
+          </div>
+          <div className="my-5">
             {campaignData.map((req, index) => (
              <motion.article
              className="rounded-xl bg-white p-4 mb-5 sm:p-6 lg:p-8 shadow-md "
@@ -264,6 +277,7 @@ function Campaign() {
           </div>
         </div>
       </div>
+      <Footer />
     </>
   );
 }

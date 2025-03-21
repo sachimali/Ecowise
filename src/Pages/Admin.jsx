@@ -456,12 +456,17 @@ export default function Blogs() {
       </div>
 
       <header>
-        <div className="mx-auto max-w-screen-xl px-4 py-4 sm:px-6 sm:py-6 lg:px-8">
+        <div className="mx-auto max-w-screen-xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
           <div className="sm:flex sm:items-center sm:justify-center">
             <div className="text-center sm:text-left">
               <h1 className="text-2xl font-bold text-gray-900 sm:text-3xl">
                 Welcome Back, {username}!
               </h1>
+
+              <p className="mt-1.5 text-sm text-gray-500">
+                Discover fascinating insights about waste management and its
+                importance.! 🎉
+              </p>
             </div>
 
             
@@ -555,7 +560,31 @@ export default function Blogs() {
               </button>
             </div>
 
-            
+            {/* <div>
+              <button
+                className={`${
+                  activeTab === "documents"
+                    ? "bg-sky-500 text-white"
+                    : "text-gray-500 hover:text-gray-700"
+                } px-3 py-2 rounded-md transition duration-100 w-[10rem]`}
+                onClick={() => handleTabChange("documents")}
+              >
+                Document
+              </button>
+            </div> */}
+
+            <div>
+              <button
+                className={`${
+                  activeTab === "admin"
+                    ? "bg-sky-500 text-white"
+                    : "text-gray-500 hover:text-gray-700"
+                } px-3 py-2 rounded-md transition duration-100 w-[10rem]`}
+                onClick={() => handleTabChange("admin")}
+              >
+                Create Admin
+              </button>
+            </div>
           </fieldset>
         </div>
       </div>
@@ -787,7 +816,7 @@ export default function Blogs() {
                     className="h-12 mx-auto mb-3 text-green-400 dark:text-green-600"
                     viewBox="0 0 24 27"
                     fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
+                    // xmlns="http://www.w3.org/2000/svg"
                   >
                     <path
                       d="M14.017 18L14.017 10.609C14.017 4.905 17.748 1.039 23 0L23.995 2.151C21.563 3.068 20 5.789 20 8H24V18H14.017ZM0 18V10.609C0 4.905 3.748 1.038 9 0L9.996 2.151C7.563 3.068 6 5.789 6 8H9.983L9.983 18L0 18Z"

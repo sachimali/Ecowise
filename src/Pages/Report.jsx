@@ -112,7 +112,6 @@ export default function Report() {
 
   if (loading) {
     return (
-      
       <div className="h-screen bg-white">
         <div className="flex justify-center items-center h-full">
           <img
@@ -134,7 +133,12 @@ export default function Report() {
           <div className="grid gap-8 md:grid-cols-2 lg:gap-12 ">
             <div>
               <div className="h-64 overflow-hidden rounded-lg bg-gray-100 shadow-lg md:h-auto">
-                
+                <img
+                  src="https://images.unsplash.com/photo-1719754522973-0df0412be05e?q=80&w=3474&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                  loading="lazy"
+                  alt="Photo by Martin Sanchez"
+                  className="h-full w-full object-cover object-center opacity-90"
+                />
               </div>
             </div>
 
@@ -143,6 +147,22 @@ export default function Report() {
                 Report Improper Disposal!
                 {/* <span className="text-green-600">Greener</span>{" "} */}
               </h2>
+
+              <p className="text-center mb-3 sm:text-xl md:mb-4 md:py-6 text-grey-200 font-custom2">
+                "Make a positive impact with our curated selection of
+                eco-friendly products. Join us in the journey towards a greener
+                tomorrow, where every choice matters. Explore sustainable
+                solutions for your everyday needs and discover how small changes
+                can lead to a significant difference!"
+              </p>
+
+              <div className="flex items-center justify-center mt-2">
+                <h2 className="mb-2 text-center text-4xl font-semibold my-text font-custom md:mb-4 md:text-center text-white">
+                  <span className="text-green-800">Empower</span> |{" "}
+                  <span className="text-green-600">Inspire</span> |{" "}
+                  <span className="text-green-800">Contribute</span>
+                </h2>
+              </div>
             </div>
           </div>
         </div>
@@ -291,11 +311,23 @@ export default function Report() {
             </div>
           </form>
 
-  
+          {/* <div className=" mx-auto max-w-100 text-center mt-5">
+            <p className="text-green-800 sm:text-lg ">
+              Already reported a problem?{" "}
+              <a
+                href="#"
+                className="text-green-500 underline transition duration-100 hover:text-green-600 active:text-indigo-700"
+              >
+                Check progress
+              </a>
+            </p>
+          </div> */}
         </div>
       </div>
 
-      
+      <div>
+        <Footer />
+      </div>
     </>
   );
 }

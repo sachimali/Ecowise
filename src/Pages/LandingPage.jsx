@@ -22,7 +22,7 @@ function LandingPage() {
           <Products />
           <Blogs />
           <Testimonial/>
-          
+          <Footer />
         </>
       )}
     </div>

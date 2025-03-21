@@ -60,14 +60,27 @@ function Ecommerce() {
             <div className="grid gap-8 md:grid-cols-2 lg:gap-12">
               <div>
                 <div className="overflow-hidden rounded-lg bg-green-100 shadow-lg">
-                  
+                  <img
+                    src="https://www.conserve-energy-future.com/wp-content/uploads/2023/04/recycled-boxes.jpg"
+                    loading="lazy"
+                    alt="Photo by Martin Sanchez"
+                    className="h-full w-full object-center opacity-75"
+                  />
                 </div>
               </div>
               <div className="flex flex-col justify-between alimd:pt-8 text-black">
-                <h2 className="mb-0 text-center text-4xl my-text font-fira-sans font-semibold md:text-center">
+                <h2 className="mb-5 text-center text-4xl my-text font-fira-sans font-semibold md:text-center">
                   Embrace a <span className="text-green-600">Greener</span>{" "}
                   Tomorrow
                 </h2>
+
+                <p className="text-center mb-6 sm:text-xl md:mb-8 text-grey-200 font-custom2">
+                  "Make a positive impact with our curated selection of
+                  eco-friendly products. Join us in the journey towards a
+                  greener tomorrow, where every choice matters. Explore
+                  sustainable solutions for your everyday needs and discover how
+                  small changes can lead to a significant difference!"
+                </p>
 
                 <div className="flex items-center justify-center">
                   <Link to="/requestproduct">
@@ -146,11 +159,28 @@ function Ecommerce() {
             </div>
           </AnimatePresence>
 
-          <div className=" flex items-center justify-center sm:col-span-2">
-            
-          </div>
+          
           
         </section>
+        <section className="bg-[#d2f8b2] text-white py-6 text-center ">
+          <h2 className="text-3xl font-bold">
+            Explore More Sustainable Solutions
+          </h2>
+          <p className="mb-4">
+            Discover a wider range of eco-friendly products and learn how you
+            can make a difference.
+          </p>
+          <a
+            href="#"
+            className=" bg-green-600 text-white px-4 py-2 rounded-md font-bold hover:bg-green-700 text-white hover:no-underline text-decoration-none"
+          >
+            See More
+          </a>
+        </section>
+      </div>
+
+      <div>
+        <Footer />
       </div>
     </>
   );
