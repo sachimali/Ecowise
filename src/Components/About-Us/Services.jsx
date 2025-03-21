@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 export default function Services() {
   return (
     <div>
-      <section className="text-black" style={{ background: "#E2F5D2" }}>
+      <section className="text-black" style={{ background: "#F0FFF0" }}>
         <div className="h-1 bg-gray-200 rounded overflow-hidden md:w-5/6 mx-auto">
           <div className="w-ful h-full bg-green-500"></div>
         </div>
