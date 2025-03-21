@@ -27,7 +27,7 @@ function App() {
         <span class="h-px flex-1 bg-green-500"></span>
       </span>
 
-      <div className="flex justify-center ">
+      <div className="flex justify-center items ">
         <div className="w-full max-w-screen-xl px-4 sm:px-6 lg:px-8 border-b border-gray-300 ">
           <fieldset className="flex flex-wrap mb-3">
             <legend className="sr-only">Tab Options</legend>
@@ -71,18 +71,7 @@ function App() {
               </button>
             </div>
 
-            <div>
-              <button
-                className={`${
-                  activeTab === "certificates"
-                    ? "bg-sky-500 text-white"
-                    : "text-gray-500 hover:text-gray-700"
-                } px-3 py-2 rounded-md transition duration-100 w-[10rem]`}
-                onClick={() => handleTabChange("certificates")}
-              >
-                Certificate
-              </button>
-            </div>
+            
           </fieldset>
         </div>
       </div>
@@ -99,11 +88,7 @@ function App() {
         </div>
       )}
 
-      {activeTab === "certificates" && (
-        <div className="px-6 md:px-8 bg-white">
-          <UserCertificates />
-        </div>
-      )}
+      
       {activeTab === "upcomingCampaigns" && (
         <div className="px-6 md:px-8 bg-white">
           <UserUpcomingCampaign />
