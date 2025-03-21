@@ -29,7 +29,6 @@ import Loader from "../Components/Loader.jsx";
 
 import { uploadBytes } from "firebase/storage";
 import AdminRegister from "../Components/AdminRegister.jsx";
-import Chart from "../Components/Chart.jsx";
 import AdminTeam from "../Components/AdminTeam.jsx";
 import AdminStats from "../Components/AdminStats.jsx";
 import Feedback from "react-bootstrap/esm/Feedback.js";
@@ -477,7 +476,7 @@ export default function Blogs() {
 
       <AdminStats guides={guides.length} manuals={manuals.length}/>
 
-      <LeaderboardApp />
+      {/* <LeaderboardApp />  */}
       <div className="flex flex-col md:flex-row lg:px-32 md:px-32">
         <div className="md:flex bg-white w-11/12 md:w-6/12 mx-auto my-4 text-center">
           <div className=" md:w-11/12 mx-auto border-2 border-black rounded-lg h-full md:justify-end">
