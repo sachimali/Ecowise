@@ -31,18 +31,18 @@ export default function Testimonial() {
     <div >
       <div className="lg:px-32">
         {/* <div className="h-1 rounded overflow-hidden"> */}
-        {/* <div className="w-full md:w-3/4 h-full bg-green-500 mx-auto"></div> */}
-
-        <div className="h-1 bg-gray-200  rounded overflow-hidden">
-          <div className="w-full h-full bg-green-500"></div>
-        </div>
-        <h1 className="mt-2 p-2 text-center text-2xl font-bold text-gray-800 md:mb-2 lg:text-3xl"> Feedbacks
+          {/* <div className="w-full md:w-3/4 h-full bg-green-500 mx-auto"></div> */}
+        
+          <div className="h-1 bg-gray-200  rounded overflow-hidden">
+        <div className="w-ful h-full bg-green-500"></div>
+      </div>
+        <h1 className="mt-2 text-center text-2xl font-bold text-gray-800 md:mb-2 lg:text-3xl"> Feedbacks
         </h1>
       </div>
 
-      <Marquee pauseOnHover speed={10}>
+      <Marquee pauseOnHover speed={20}>
         <div className="max-w-screen-2xl  mx-auto text-center">
-          <div className="flex p-1 align-middle items-center snap-center snap-always">
+          <div className="flex  py-10  px-10align-middle items-center snap-center snap-always">
             {testimonials.map((testimonial, index) => (
               <motion.div
                 key={index}
@@ -50,7 +50,7 @@ export default function Testimonial() {
                 style={{ animationDelay: `${index * 0.2}s` }} // Delay animation for each card
                 initial={{
                   opacity: 0,
-
+          
                   y: 50,
                 }}
                 whileHover={{ scale: 1.05 }}
