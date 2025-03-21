@@ -456,17 +456,12 @@ export default function Blogs() {
       </div>
 
       <header>
-        <div className="mx-auto max-w-screen-xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
+        <div className="mx-auto max-w-screen-xl px-4 py-4 sm:px-6 sm:py-6 lg:px-8">
           <div className="sm:flex sm:items-center sm:justify-center">
             <div className="text-center sm:text-left">
               <h1 className="text-2xl font-bold text-gray-900 sm:text-3xl">
                 Welcome Back, {username}!
               </h1>
-
-              <p className="mt-1.5 text-sm text-gray-500">
-                Discover fascinating insights about waste management and its
-                importance.! 🎉
-              </p>
             </div>
 
             
@@ -560,31 +555,7 @@ export default function Blogs() {
               </button>
             </div>
 
-            {/* <div>
-              <button
-                className={`${
-                  activeTab === "documents"
-                    ? "bg-sky-500 text-white"
-                    : "text-gray-500 hover:text-gray-700"
-                } px-3 py-2 rounded-md transition duration-100 w-[10rem]`}
-                onClick={() => handleTabChange("documents")}
-              >
-                Document
-              </button>
-            </div> */}
-
-            <div>
-              <button
-                className={`${
-                  activeTab === "admin"
-                    ? "bg-sky-500 text-white"
-                    : "text-gray-500 hover:text-gray-700"
-                } px-3 py-2 rounded-md transition duration-100 w-[10rem]`}
-                onClick={() => handleTabChange("admin")}
-              >
-                Create Admin
-              </button>
-            </div>
+            
           </fieldset>
         </div>
       </div>

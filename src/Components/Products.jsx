@@ -36,7 +36,7 @@ function Products() {
   return (
     <section className="text-gray-600 body-font">
       <div className="h-1 bg-gray-200 rounded overflow-hidden md:w-5/6 mx-auto">
-        <div className="w-ful h-full bg-green-500"></div>
+        <div className="w-full h-full bg-green-500"></div>
       </div>
       <div className="container p-5 mx-auto">
         <div className="flex flex-col">
