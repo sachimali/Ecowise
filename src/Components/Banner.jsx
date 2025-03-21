@@ -17,7 +17,6 @@ function Banner() {
         <source
           src={video}
           type="video/mp4"
-          // src="https://tecdn.b-cdn.net/img/video/Tropical.mp4"
         />
       </video>
 

@@ -55,56 +55,12 @@ const RequestProduct = () => {
   return (
     <>
       <Navbar />
-
-      <div
-        className="py-10 sm:py-10 lg:py-16 bg-cover bg-center relative"
-        style={{
-          backgroundImage:
-            'url("https://as1.ftcdn.net/v2/jpg/05/75/03/60/1000_F_575036010_MYbpCq6BTv8c2NECBvdiHRdxZ2KPAk4w.jpg")',
-          backgroundPosition: "center",
-          position: "relative",
-        }}
-      >
-        <div className="mx-auto max-w-screen-xxl px-4 md:px-8 py-12 md:py-16">
-          <div className="grid gap-8 md:grid-cols-2 lg:gap-12">
-            <div className="flex flex-col items-center justify-between pt-8 text-white">
-              <h2 className="mb-2 text-center text-4xl my-text font-custom font-semibold text-green-900 md:mb-4 md:text-center shadow-xl">
-                ECO-FRIENDLY PRODUCT
-              </h2>
-
-              {/* <p className="mb-6 text-center sm:text-xl md:mb-8 text-green-900 font-custom2">
-                Welcome to our community-driven initiative where positive change
-                begins with you. We invite you to embark on a journey to make a
-                lasting impact. By raising this campaign, you're not just
-                advocating for a cause, but you're actively contributing to the
-                betterment of our society. Your support ensures that together,
-                we can create a brighter and more sustainable future. Every
-                donation, every share, and every voice raised in support brings
-                us one step closer to our shared goals. Join us today, and let's
-                make a difference that lasts a lifetime!
-              </p> */}
-              <h2 className="mb-2 text-center text-4xl font-semibold my-text font-custom md:mb-4 md:text-center text-white">
-                <span className="text-green-800">Empower</span> |{" "}
-                <span className="text-green-800">Inspire</span> |{" "}
-                <span className="text-green-800">Contribute</span>
-              </h2>
-            </div>
-          </div>
-        </div>
-      </div>
-
       <div className="bg-white py-6 sm:py-8 lg:py-12 mx-2 md:mx-4">
         <div className="mx-auto max-w-screen-md">
           <div className="mb-6 bg-white p-4 rounded-lg shadow-md">
             <h2 className="mb-4 text-center text-3xl font-bold text-gray-800 md:mb-6 lg:text-4xl">
               Add Your Own Ecofriendly product!
             </h2>
-
-            <p className="mx-auto max-w-screen-md text-center text-gray-500 md:text-lg">
-              Discover a world of sustainable innovation and add your
-              eco-friendly product to make a positive impact!
-            </p>
-
             <form
               className="mx-auto grid max-w-screen-md gap-4 sm:grid-cols-2 mt-4"
               onSubmit={handleSubmit}
@@ -191,19 +147,10 @@ const RequestProduct = () => {
                   Submit
                 </button>
 
-                <span className="text-sm text-gray-500">*Required</span>
+                
               </div>
 
-              <p className="text-xs text-gray-400 mt-2">
-                By signing up to our newsletter you agree to our{" "}
-                <a
-                  href="#"
-                  className="underline transition duration-100 hover:text-green-500 active:text-green-600"
-                >
-                  Privacy Policy
-                </a>
-                .
-              </p>
+              
             </form>
           </div>
         </div>
@@ -211,7 +158,6 @@ const RequestProduct = () => {
 
 
       <div>
-        <Footer />
       </div>
     </>
   );

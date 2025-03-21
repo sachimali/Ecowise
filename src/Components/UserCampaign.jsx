@@ -57,10 +57,6 @@ export default function UserCampaign() {
           Campaigns Hosted by you
         </h1>
 
-        <p className="p-3 m-2 mx-auto max-w-screen-md text-center text-gray-500 md:text-lg">
-          "Discover the campaigns you've hosted, reflecting your impactful
-          contributions and shared experiences."
-        </p>
       </div>
 
       <div className="">

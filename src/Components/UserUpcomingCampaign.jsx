@@ -61,15 +61,12 @@ export default function UserUpcomingCampaign() {
 
   return (
     <>
-      <div className=" py-2 mt-2  flex flex-col text-center w-full mb-5">
+      <div className=" py-2 mt-2  flex flex-col text-center w-full mb-1">
         <h1 className="sm:text-3xl text-2xl title-font font-bold text-gray-800">
           Upcoming Campaigns
         </h1>
 
-        <p className="p-3 mx-auto max-w-screen-md text-center text-gray-500 md:text-lg">
-          "Explore upcoming campaigns, each holding the promise of new
-          connections, meaningful engagement, and positive change."
-        </p>
+        
       </div>
 
       <div className="my-8 py-4 ">
@@ -88,9 +85,9 @@ export default function UserUpcomingCampaign() {
           </>
         ) : (
           filteredCampaigns.map((req) => (
-            <div className="flex items-center justify-center">
+            <div className="flex items-center justify-center ">
             <article
-              className="rounded-xl bg-white p-8 ring mb-5  ring-indigo-50 sm:p-6 lg:p-8"
+              className="rounded-xl w-3/4  bg-white p-8 ring mb-5  ring-indigo-50 sm:p-6 lg:p-8"
               key={req.id}
             >
               <div className="flex items-start sm:gap-8">

@@ -45,14 +45,12 @@ export default function Blogs() {
     <>
       <div className="bg-white py-3 sm:py-9 lg:py-12 ">
         <div className="mx-auto max-w-screen-2xl px-2 md:px-8">
-          <div className="md:mb-16">
-            <h2 className="text-center text-2xl font-bold text-gray-800 md:mb-6 lg:text-3xl">
+          <div className="md:mb-1">
+            <h2 className="text-center text-2xl font-bold text-gray-800 md:mb-3 lg:text-3xl">
               Discover Your Stories
             </h2>
 
-            <p className="mx-auto max-w-screen-md text-center text-gray-500 md:text-lg m-2">
-              "Uncover blogs written by you and relive your experiences"
-            </p>
+            
           </div>
 
           <div>

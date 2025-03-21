@@ -301,8 +301,6 @@ export default function Registration() {
 
             <div className="flex items-center justify-center sm:col-span-2">
               <button
-                // style={customStyle}
-
                 className="inline-block rounded-lg px-8 py-3 bg-green-800 text-center text-sm font-semibold text-white outline-none ring-yellow-300 transition duration-100 hover:bg-green-600 focus-visible:ring md:text-base"
               >
                 Submit

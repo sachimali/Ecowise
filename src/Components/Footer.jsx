@@ -144,16 +144,6 @@ function Footer() {
                       About
                     </Link>
                   </li>
-
-                  {/* <li>
-                    <Link
-                      className="text-gray-700 transition hover:text-green-500"
-                      to="/stats"
-                    >
-                      Statistics
-                    </Link>
-                  </li> */}
-
                   <li>
                     <Link
                       className="text-gray-700 transition hover:text-green-500"

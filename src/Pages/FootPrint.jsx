@@ -360,9 +360,9 @@ function Footprint() {
         </div>
       </div>
 
-      <div>
+      {/* <div>
         <Footer />
-      </div>
+      </div> */}
     </>
   );
 }
