@@ -16,13 +16,192 @@ import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import Footer from "../Components/Footer";
 import Loader from "../Components/Loader";
-import { motion } from "framer-motion"; // Import motion from framer-motion
+import { motion, AnimatePresence } from "framer-motion"; // Added AnimatePresence
+
+// Sample leaderboard data - replace with your actual data fetching logic
+const leaderboardData = [
+  {
+    id: 1,
+    name: "Sarah Johnson",
+    contributions: 32,
+    campaigns: 15,
+    badges: [
+      { id: 1, code: "R", color: "#27ae60" },
+      { id: 2, code: "W", color: "#e74c3c" },
+      { id: 3, code: "E", color: "#f39c12" }
+    ],
+    badgeType: "gold"
+  },
+  {
+    id: 2,
+    name: "Michael Chen",
+    contributions: 28,
+    campaigns: 12,
+    badges: [
+      { id: 1, code: "R", color: "#27ae60" },
+      { id: 2, code: "C", color: "#3498db" }
+    ],
+    badgeType: "silver"
+  },
+  {
+    id: 3,
+    name: "Emma Rodriguez",
+    contributions: 25,
+    campaigns: 10,
+    badges: [
+      { id: 1, code: "R", color: "#27ae60" },
+      { id: 2, code: "W", color: "#e74c3c" }
+    ],
+    badgeType: "bronze"
+  },
+  {
+    id: 4,
+    name: "James Wilson",
+    contributions: 22,
+    campaigns: 8,
+    badges: [
+      { id: 1, code: "C", color: "#3498db" }
+    ],
+    badgeType: "standard"
+  }
+];
+
+// Leaderboard Component
+const Leaderboard = ({ isOpen, onClose }) => {
+  const [activeTab, setActiveTab] = useState('recent');
+
+  // Badge styles
+  const getBadgeStyle = (type) => {
+    switch (type) {
+      case 'gold': return {
+        background: 'linear-gradient(135deg, #f9d423 0%, #e65c00 100%)'
+      };
+      case 'silver': return {
+        background: 'linear-gradient(135deg, #bdc3c7 0%, #8e9eab 100%)'
+      };
+      case 'bronze': return {
+        background: 'linear-gradient(135deg, #e79e4f 0%, #a87732 100%)'
+      };
+      default: return {
+        background: 'linear-gradient(135deg, #3498db 0%, #2980b9 100%)'
+      };
+    }
+  };
+
+  // Badge letter function
+  const getBadgeLetter = (type) => {
+    switch (type) {
+      case 'gold': return 'G';
+      case 'silver': return 'S';
+      case 'bronze': return 'B';
+      default: return 'S';
+    }
+  };
+
+  return (
+    <AnimatePresence>
+      {isOpen && (
+        <>
+          {/* Overlay */}
+          <motion.div 
+            className="fixed inset-0 bg-black z-40"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 0.5 }}
+            exit={{ opacity: 0 }}
+            onClick={onClose}
+          />
+          
+          {/* Sidebar */}
+          <motion.div 
+            className="fixed top-0 right-0 h-full max-w-xs w-full bg-white shadow-lg z-50 overflow-y-auto"
+            initial={{ x: "100%" }}
+            animate={{ x: 0 }}
+            exit={{ x: "100%" }}
+            transition={{ type: "spring", damping: 25, stiffness: 300 }}
+          >
+            <div className="p-4">
+              <div className="flex justify-between items-center mb-4">
+                <h2 className="text-xl font-bold">Leaderboard</h2>
+                <button 
+                  onClick={onClose}
+                  className="text-gray-600 hover:text-gray-900"
+                >
+                  <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                  </svg>
+                </button>
+              </div>
+              
+              <p className="text-gray-600 text-sm mb-4">
+                Members with the most participation in EcoWise campaigns
+              </p>
+
+              <div className="tabs flex justify-center mb-4">
+                <button 
+                  className={`tab px-3 py-1 mx-1 rounded-full text-sm font-semibold cursor-pointer border-none ${activeTab === 'recent' ? 'bg-gray-800 text-white' : 'bg-white'}`}
+                  onClick={() => setActiveTab('recent')}
+                >
+                  Recent
+                </button>
+                <button 
+                  className={`tab px-3 py-1 mx-1 rounded-full text-sm font-semibold cursor-pointer border-none ${activeTab === 'allTime' ? 'bg-gray-800 text-white' : 'bg-white'}`}
+                  onClick={() => setActiveTab('allTime')}
+                >
+                  All Time
+                </button>
+              </div>
+              
+              <div className="leaderboard-list flex flex-col gap-3">
+                {leaderboardData.map((user, index) => (
+                  <div className="leaderboard-item flex items-center bg-white rounded-lg p-2 shadow-sm transition duration-200 hover:-translate-y-1 relative" key={user.id}>
+                    <div className="rank text-base font-bold w-6 text-center">{index + 1}</div>
+                    <div className="user-info flex items-center flex-1">
+                      <div 
+                        className="badge w-10 h-10 rounded-full flex items-center justify-center mr-3 text-white font-bold text-sm"
+                        style={getBadgeStyle(user.badgeType)}
+                      >
+                        {getBadgeLetter(user.badgeType)}
+                      </div>
+                      <div className="user-details flex flex-col">
+                        <div className="user-name text-sm font-semibold">{user.name}</div>
+                        <div className="view-count text-gray-500 text-xs">{user.contributions} contributions</div>
+                      </div>
+                    </div>
+                    <div className="badges-container flex flex-wrap gap-1 ml-auto justify-end">
+                      {user.badges.slice(0, 2).map(badge => (
+                        <div 
+                          key={badge.id}
+                          className="badge-small w-6 h-6 rounded-md flex items-center justify-center text-xs font-semibold" 
+                          style={{ backgroundColor: badge.color, color: 'white' }}
+                        >
+                          {badge.code}
+                        </div>
+                      ))}
+                      {user.badges.length > 2 && (
+                        <div className="text-xs text-gray-500">+{user.badges.length - 2}</div>
+                      )}
+                    </div>
+                  </div>
+                ))}
+                
+                <div className="see-more text-center py-2 bg-gray-100 rounded-lg mt-2 text-sm font-semibold text-gray-800 cursor-pointer">
+                  See More
+                </div>
+              </div>
+            </div>
+          </motion.div>
+        </>
+      )}
+    </AnimatePresence>
+  );
+};
 
 function Campaign() {
   const [campaignData, setCampaignData] = useState([]);
   const [userData, setUserData] = useState(null);
   const [selectedCampaignId, setSelectedCampaignId] = useState(null);
   const [loading, setLoading] = useState(true);
+  const [isLeaderboardOpen, setIsLeaderboardOpen] = useState(false);
 
   useEffect(() => {
     const loadUserData = async () => {
@@ -125,6 +304,29 @@ function Campaign() {
     }
   };
 
+  // Toggle leaderboard sidebar
+  const toggleLeaderboard = () => {
+    setIsLeaderboardOpen(!isLeaderboardOpen);
+  };
+
+  // Close leaderboard sidebar
+  const closeLeaderboard = () => {
+    setIsLeaderboardOpen(false);
+  };
+
+  // Prevent body scrolling when leaderboard is open
+  useEffect(() => {
+    if (isLeaderboardOpen) {
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = 'unset';
+    }
+    
+    return () => {
+      document.body.style.overflow = 'unset';
+    };
+  }, [isLeaderboardOpen]);
+
   if (loading) {
     return <Loader />;
   }
@@ -134,7 +336,16 @@ function Campaign() {
       <Navbar />
       <div style={{ background: "#E2F5D2" }}>
         <div className="mx-auto max-w-screen-xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8 lg:py-16 ">
-          <div className="flex flex-col text-center w-full mb-20">
+          <div className="flex flex-col text-center w-full mb-10 relative">
+            <button 
+              className="absolute right-0 top-0 bg-green-500 text-white py-2 px-4 rounded-md shadow-md hover:bg-green-600 transition duration-300 flex items-center"
+              onClick={toggleLeaderboard}
+            >
+              <span>Leaderboard</span>
+              <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 ml-2" viewBox="0 0 20 20" fill="currentColor">
+                <path fillRule="evenodd" d="M3 5a2 2 0 012-2h10a2 2 0 012 2v10a2 2 0 01-2 2H5a2 2 0 01-2-2V5zm11 1a1 1 0 10-2 0v5.586l-1.293-1.293a1 1 0 10-1.414 1.414l3 3a1 1 0 001.414 0l3-3a1 1 0 00-1.414-1.414L14 11.586V6z" clipRule="evenodd" />
+              </svg>
+            </button>
             
             <h1 className="text-2xl font-bold text-gray-900 sm:text-3xl py-3">
               Upcoming Campaigns
@@ -277,6 +488,14 @@ function Campaign() {
           </div>
         </div>
       </div>
+      
+      {/* Sliding Leaderboard Component */}
+      <Leaderboard 
+        isOpen={isLeaderboardOpen} 
+        onClose={closeLeaderboard} 
+      />
+      
+      <ToastContainer />
       <Footer />
     </>
   );
