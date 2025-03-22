@@ -402,5 +402,12 @@ The Firestore database contains the following collections relevant to the user p
 The application uses React Router for navigation. The user can navigate between different pages such as the user profile, feedback, add blog, request campaign, and certificate pages.
 
 ...existing content...
-hii
-sachii
+
+### Homepage
+![Homepage](./assets/images/homepage.png)
+
+### Features Page
+![Features Page](./assets/images/features.png)
+
+### Contact Page
+![Contact Page](./assets/images/contact.png)
