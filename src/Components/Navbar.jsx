@@ -175,7 +175,7 @@ function Navbar() {
                       >
                         <li>
                           <Link
-                            to="/"
+                            to="/classify"
                             className="block py-2 px-4 text-gray-700 hover:text-green-500"
                             style={{ textDecoration: "none" }}
                           >
