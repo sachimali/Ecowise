@@ -3,10 +3,12 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Link } from "react-router-dom";
 // import video from "../assets"
 import video from "../assets/videoBG.mp4";
+import Navbar from "../Components/Navbar";
 
 function Banner() {
   return (
     <div className="relative h-[100vh] overflow-hidden">
+      <Navbar />
       <video
         className="absolute inset-0 w-full h-full object-cover"
         autoPlay

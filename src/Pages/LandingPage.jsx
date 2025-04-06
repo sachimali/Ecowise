@@ -15,7 +15,7 @@ function LandingPage() {
     <div>
       {(
         <>
-          <Navbar />
+          {/* <Navbar /> */}
           <Banner />
           <StatsView />
           <Services />
