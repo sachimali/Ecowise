@@ -38,7 +38,7 @@ function Navbar() {
   return (
     <header
       className="border-b border-gray-700 md:border-b-0 md:border-none"
-      // style={{ background: "#C5EBA8" }}
+      style={{ zIndex: 50, position: "relative" }} // Increased z-index and set position to relative
     >
       <div className="mx-auto max-w-screen-xl px-4 sm:px-6 lg:px-8 ">
       <div className="flex h-16 items-center justify-between md:border-b-2 md:border-gray-200">
@@ -52,22 +52,22 @@ function Navbar() {
            className="flex font-medium items-center justify-center hover:text-green-500 text-gray-900  md:mb-0"
            style={{ textDecoration: "none" }}
            >              
-           <img 
-             className="w-11 h-11 text-white mix-blend-darken" 
+           {/* <img 
+             className="w-11 h-11 text-white mix-blend-exclusion" 
              id="logo"
              src={Logo} 
              alt="" 
              srcSet="" 
              // onMouseOver={e => e.currentTarget.src = LogoL} 
              // onMouseOut={e => e.currentTarget.src = Logo}
-           />
+           /> */}
            <span
-             className="text-3xl text-[#02391e]  hover:text-[#99e631] italic font-bold"
-             style={{ textDecoration: "none" }}
+             className="text-3xl text-[#02391e] hover:text-[#99e631] italic font-bold"
+             style={{ textDecoration: "none", fontFamily: "'Poppins', sans-serif" }} // Applied custom font
              onMouseOver={() => document.getElementById('logo').src = LogoL}
              onMouseOut={() => document.getElementById('logo').src = Logo}
            >
-             EcoWise
+             ECOWISE
            </span>
            </a>
          </Link>
@@ -93,11 +93,11 @@ function Navbar() {
             <a>
             {" "}
             <Link
-              to="/ecommerce"
+              to="/classify"
               className="text-gray-500 hover:text-green-500"
               style={{ textDecoration: "none" }}
             >
-              Products
+               Waste Classification Model
             </Link>{" "}
             </a>
           </li>
@@ -106,11 +106,11 @@ function Navbar() {
                   <a>
                     {" "}
                     <Link
-                      to="/blogs"
+                      to="/maps"
                       className="text-gray-500 hover:text-green-500"
                       style={{ textDecoration: "none" }}
                     >
-                      Blogs
+                       Bin Locator
                     </Link>{" "}
                   </a>
                 </li>
@@ -118,26 +118,15 @@ function Navbar() {
                   <a>
                     {" "}
                     <Link
-                      to="/campaign"
+                      to="/footprint"
                       className="text-gray-500 hover:text-green-500"
                       style={{ textDecoration: "none" }}
                     >
-                      Campaigns
+                      Carbon Footprint
                     </Link>{" "}
                   </a>
                 </li>
-                {/* <li>
-                  <a>
-                    {" "}
-                    <Link
-                      to="/guideline"
-                      className="text-gray-500 hover:text-green-500"
-                      style={{ textDecoration: "none" }}
-                    >
-                      Guides
-                    </Link>{" "}
-                  </a>
-                </li> */}
+                
                 <li>
                   <div className="relative">
                     <div
@@ -175,29 +164,29 @@ function Navbar() {
                       >
                         <li>
                           <Link
-                            to="/"
+                            to="/ecommerce"
                             className="block py-2 px-4 text-gray-700 hover:text-green-500"
                             style={{ textDecoration: "none" }}
                           >
-                            Waste Classification Model
+                            Products
                           </Link>
                         </li>
                         <li>
                           <Link
-                            to="/maps"
+                            to="/blogs "
                             className="block py-2 px-4 text-gray-700 hover:text-green-500"
                             style={{ textDecoration: "none" }}
                           >
-                            Bin Locator
+                            Blogs 
                           </Link>
                         </li>
                         <li>
                           <Link
-                            to="/footprint"
+                            to="/campaign"
                             className="block py-2 px-4 text-gray-700 hover:text-green-500"
                             style={{ textDecoration: "none" }}
                           >
-                            Carbon Footprint
+                            Campaigns 
                           </Link>
                         </li>
                         

@@ -202,6 +202,7 @@ function Campaign() {
   const [selectedCampaignId, setSelectedCampaignId] = useState(null);
   const [loading, setLoading] = useState(true);
   const [isLeaderboardOpen, setIsLeaderboardOpen] = useState(false);
+  const [registeredCampaigns, setRegisteredCampaigns] = useState([]); // Track registered campaigns
 
   useEffect(() => {
     const loadUserData = async () => {
@@ -243,10 +244,12 @@ function Campaign() {
         );
 
         const campaignSnapshot = await getDocs(campaignQuery);
-        const campaignData = campaignSnapshot.docs.map((doc) => ({
-          id: doc.id,
-          ...doc.data(),
-        }));
+        const campaignData = campaignSnapshot.docs
+          .map((doc) => ({
+            id: doc.id,
+            ...doc.data(),
+          }))
+          .filter((campaign) => new Date(campaign.date) >= today); // Filter out expired campaigns
         setCampaignData(campaignData);
       } catch (error) {
         console.error("Error fetching approved data:", error.message);
@@ -258,6 +261,12 @@ function Campaign() {
     fetchCampaignData();
   }, []);
 
+  useEffect(() => {
+    // Load registered campaigns from localStorage on page load
+    const storedRegisteredCampaigns = JSON.parse(localStorage.getItem("registeredCampaigns")) || [];
+    setRegisteredCampaigns(storedRegisteredCampaigns);
+  }, []);
+
   const [showModal, setShowModal] = useState(false);
 
   const handleRegisterClick = (reqId) => {
@@ -265,15 +274,8 @@ function Campaign() {
     setShowModal(true);
   };
 
-  const handleConfirmRegistration = () => {};
-
-  const handleCancelRegistration = () => {
-    setShowModal(false);
-  };
-
-  const handleJoinUs = async () => {
+  const handleConfirmRegistration = async () => {
     try {
-      setShowModal(false);
       const username = localStorage.getItem("username");
 
       const docRef = doc(db, "requests", selectedCampaignId);
@@ -290,6 +292,11 @@ function Campaign() {
             volunteers: arrayUnion(username),
           });
         }
+        setRegisteredCampaigns((prev) => {
+          const updatedCampaigns = [...prev, selectedCampaignId];
+          localStorage.setItem("registeredCampaigns", JSON.stringify(updatedCampaigns)); // Save to localStorage
+          return updatedCampaigns;
+        });
         toast.success("Successfully Registered for campaign", {
           autoClose: 1000,
         });
@@ -300,8 +307,14 @@ function Campaign() {
     } catch (error) {
       console.error("Error joining campaign:", error.message);
     } finally {
-      setLoading(false);
+      setShowModal(false);
+      setSelectedCampaignId(null); // Reset selected campaign ID
     }
+  };
+
+  const handleCancelRegistration = () => {
+    setShowModal(false);
+    setSelectedCampaignId(null); // Reset selected campaign ID
   };
 
   // Toggle leaderboard sidebar
@@ -447,7 +460,7 @@ function Campaign() {
                           className="text-l bg-green-500 text-white py-1 px-1 rounded-md hover:bg-green-600 focus:outline-none focus:shadow-outline-green active:bg-green-800 ml-auto flex items-center"
                           onClick={() => handleRegisterClick(req.id)}
                         >
-                          {selectedCampaignId === req.id ? "Registered" : "Register Now"}
+                          {registeredCampaigns.includes(req.id) ? "Registered" : "Register Now"}
                         </button>
 
                         {showModal && (
@@ -463,7 +476,7 @@ function Campaign() {
                               </h3>
                               <div className="mt-4 flex gap-2">
                                 <button
-                                  onClick={handleJoinUs}
+                                  onClick={handleConfirmRegistration}
                                   className="rounded bg-green-50 px-4 py-2 text-sm font-medium text-green-600"
                                 >
                                   Yes, I'm sure
