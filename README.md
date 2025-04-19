@@ -472,3 +472,4 @@ The application uses React Router for navigation. The user can navigate between 
 
 
 #LeaaderBoard
+Pulling navbar changes!
