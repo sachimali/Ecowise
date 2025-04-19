@@ -33,7 +33,7 @@ import CampaignSuggestion from "./Pages/CampaignSuggestion";
 import "bootstrap/dist/css/bootstrap.min.css";
 import Error from "./Pages/Error";
 import Feedbacks from "./Pages/Feedbacks";
-import classify from "./Components/classify";
+import Classify from "./Components/classify";
 
 function App() {
   // const [count, setCount] = useState(0);
@@ -102,7 +102,7 @@ function App() {
             path="/classify"
             element={
               <ProtectedRoute user={username} route="/login">
-                <classify />{" "}
+                <Classify />{" "}
               </ProtectedRoute>
             }
           />
