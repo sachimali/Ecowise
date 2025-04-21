@@ -3,9 +3,9 @@ import { Camera, Upload, Trash2, Loader2, XCircle } from 'lucide-react';
 import Navbar from "./Navbar";
 
 // Replace with your actual Roboflow API key and model details
-const ROBOFLOW_API_KEY = 'VALID_ROBOFLOW_API_KEY'; // Replace with your valid API key
-const ROBOFLOW_MODEL = 'valid-model-id'; // Replace with your valid model ID
-const ROBOFLOW_VERSION = 'valid-model-version'; // Replace with your valid model version
+const ROBOFLOW_API_KEY = '9VkhpRKGPeODqsuiPzcj'; // Replace with your valid API key
+const ROBOFLOW_MODEL = 'roboflow-auto-dataset/1'; // Replace with your valid model ID
+const ROBOFLOW_VERSION = '1'; // Replace with your valid model version
 const ROBOFLOW_ENDPOINT = `https://detect.roboflow.com/${ROBOFLOW_MODEL}/${ROBOFLOW_VERSION}`;
 
 const SmartWasteClassifier = () => {
