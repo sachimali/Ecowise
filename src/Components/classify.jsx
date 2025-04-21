@@ -3,9 +3,9 @@ import { Camera, Upload, Trash2, Loader2, XCircle } from 'lucide-react';
 import Navbar from "./Navbar";
 
 // Replace with your actual Roboflow API key and model details
-const ROBOFLOW_API_KEY = '9VkhpRKGPeODqsuiPzcj'; // Replace with your key
-const ROBOFLOW_MODEL = 'your-model-id'; // Replace with your model ID
-const ROBOFLOW_VERSION = 'your-model-version'; // Replace with your model version
+const ROBOFLOW_API_KEY = 'VALID_ROBOFLOW_API_KEY'; // Replace with your valid API key
+const ROBOFLOW_MODEL = 'valid-model-id'; // Replace with your valid model ID
+const ROBOFLOW_VERSION = 'valid-model-version'; // Replace with your valid model version
 const ROBOFLOW_ENDPOINT = `https://detect.roboflow.com/${ROBOFLOW_MODEL}/${ROBOFLOW_VERSION}`;
 
 const SmartWasteClassifier = () => {
@@ -68,16 +68,18 @@ const SmartWasteClassifier = () => {
         throw new Error("Invalid image element type. Expected Canvas or Image.");
       }
 
-      const formData = new FormData();
-      formData.append('image', imageBase64);
-
-      const response = await fetch(
-        `${ROBOFLOW_ENDPOINT}?format=json&api_key=${ROBOFLOW_API_KEY}`,
-        {
-          method: 'POST',
-          body: formData,
-        }
-      );
+      const response = await fetch('https://serverless.roboflow.com/infer/workflows/erroroverflow/detect-and-classify-4', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          api_key: '9VkhpRKGPeODqsuiPzcj',
+          inputs: {
+            image: { type: 'base64', value: imageBase64 },
+          },
+        }),
+      });
 
       if (!response.ok) {
         const errorText = await response.text();
@@ -85,6 +87,7 @@ const SmartWasteClassifier = () => {
       }
 
       const result = await response.json();
+      console.log(result);
 
       if (result.predictions && result.predictions.length > 0) {
         const mappedPredictions = result.predictions.map((pred) => {
